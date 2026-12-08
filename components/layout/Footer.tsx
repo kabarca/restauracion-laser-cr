@@ -5,7 +5,23 @@ import { WaveBackground } from "@/components/decor/WaveBackground";
 import { WhatsAppButton } from "@/components/whatsapp/WhatsAppButton";
 import { FacebookIcon } from "@/components/icons/FacebookIcon";
 import { InstagramIcon } from "@/components/icons/InstagramIcon";
-import { FACEBOOK_URL, FRANCHISES_ENABLED, INSTAGRAM_URL, SITE_NAME } from "@/lib/site-config";
+import {
+  FACEBOOK_URL,
+  FRANCHISES_ENABLED,
+  INSTAGRAM_URL,
+  OPENING_HOURS,
+  SITE_NAME,
+  buildTelLink,
+  formatPhone,
+} from "@/lib/site-config";
+import { franchisees } from "@/lib/content";
+
+/**
+ * Sede central — the footer carries the full NAP (name, address, phone) on every page.
+ * Before this, the address appeared only on /contacto and the phone existed nowhere as
+ * visible text, which left the site without a crawlable NAP for local search.
+ */
+const headquarters = franchisees.find((f) => f.isHeadquarters);
 
 const SOCIAL_LINKS = [
   { href: FACEBOOK_URL, label: "Facebook", Icon: FacebookIcon },
@@ -38,6 +54,23 @@ export function Footer() {
             <p className="max-w-xs text-sm text-text/70">
               Limpieza láser profesional en Costa Rica.
             </p>
+            <address className="flex flex-col gap-1 not-italic text-sm text-text/70">
+              {headquarters && <span>{headquarters.address}</span>}
+              <a
+                href={buildTelLink()}
+                className="w-fit rounded-sm hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              >
+                {formatPhone()}
+              </a>
+            </address>
+            <dl className="flex flex-col gap-1 text-sm text-text/70">
+              {OPENING_HOURS.map((block) => (
+                <div key={block.label} className="flex flex-wrap gap-x-2">
+                  <dt className="text-text/60">{block.label}:</dt>
+                  <dd className="m-0">{block.hours}</dd>
+                </div>
+              ))}
+            </dl>
             <WhatsAppButton className="w-fit" />
             <div className="flex items-center gap-3">
               {SOCIAL_LINKS.map(({ href, label, Icon }) => (

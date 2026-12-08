@@ -1,4 +1,4 @@
-import { FACEBOOK_URL, INSTAGRAM_URL, SITE_NAME, SITE_URL, WHATSAPP_NUMBER } from "@/lib/site-config";
+import { FACEBOOK_URL, INSTAGRAM_URL, OPENING_HOURS, SITE_NAME, SITE_URL, WHATSAPP_NUMBER } from "@/lib/site-config";
 import type { Faq, Franchisee, Service, Territory } from "@/types/content";
 
 export function organizationSchema() {
@@ -46,6 +46,12 @@ export function headquartersSchema(hq: Franchisee) {
       latitude: hq.geo.lat,
       longitude: hq.geo.lng,
     },
+    openingHoursSpecification: OPENING_HOURS.map((block) => ({
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [...block.days],
+      opens: block.opens,
+      closes: block.closes,
+    })),
     // The business travels to the client, so the service area is the country, with the
     // HQ's own coverage listed explicitly for local relevance.
     areaServed: [

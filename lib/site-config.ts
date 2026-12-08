@@ -28,6 +28,47 @@ export const FRANCHISE_ENTRY_FEE_USD = 19_500;
 export const FRANCHISE_MONTHLY_FEE_USD = 550;
 
 /**
+ * Business hours — the single source for both the visible footer text and the
+ * `openingHoursSpecification` in the LocalBusiness schema, so the two can never drift.
+ * `opens`/`closes` are 24h "HH:MM" as schema.org requires; `label`/`hours` are what
+ * readers see. Day names must stay in schema.org's English form.
+ */
+export const OPENING_HOURS = [
+  {
+    days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    label: "Lunes a viernes",
+    hours: "7 a.m. a 6 p.m.",
+    opens: "07:00",
+    closes: "18:00",
+  },
+  {
+    days: ["Saturday", "Sunday"],
+    label: "Sábados y domingos",
+    hours: "9 a.m. a 5 p.m.",
+    opens: "09:00",
+    closes: "17:00",
+  },
+] as const;
+
+/**
+ * Human-readable phone, e.g. "+50689019811" → "+506 8901 9811".
+ *
+ * The number previously existed only as digits inside wa.me links and JSON-LD, so the
+ * site had no crawlable phone at all — a local-SEO gap. Render this as visible text
+ * wherever the number appears, paired with `buildTelLink` for the href.
+ */
+export function formatPhone(number: string = WHATSAPP_NUMBER) {
+  const digits = number.replace(/\D/g, "");
+  const local = digits.startsWith("506") ? digits.slice(3) : digits;
+  return local.length === 8 ? `+506 ${local.slice(0, 4)} ${local.slice(4)}` : number;
+}
+
+/** `tel:` href in E.164, so the number is dialable and machine-readable. */
+export function buildTelLink(number: string = WHATSAPP_NUMBER) {
+  return `tel:+${number.replace(/\D/g, "")}`;
+}
+
+/**
  * Builds a wa.me deep link. Number is normalized to digits-only per wa.me's format.
  * Falls back to a generic greeting when no message is given, and to the site-wide
  * number when a franchisee has no WhatsApp of its own.

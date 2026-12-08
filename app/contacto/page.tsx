@@ -5,6 +5,7 @@ import { ContactForm } from "@/components/contact/ContactForm";
 import { MapEmbed } from "@/components/contact/MapEmbed";
 import { WhatsAppButton } from "@/components/whatsapp/WhatsAppButton";
 import { franchisees } from "@/lib/content";
+import { buildTelLink, formatPhone } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/contacto" },
@@ -34,7 +35,15 @@ export default function ContactoPage() {
           <div className="flex flex-col gap-6">
             <div>
               <h2 className="text-sm font-semibold uppercase tracking-wide text-secondary">Sede central</h2>
-              <p className="mt-2 text-text/80">{headquarters.address}</p>
+              <address className="mt-2 flex flex-col gap-1 not-italic text-text/80">
+                <span>{headquarters.address}</span>
+                <a
+                  href={buildTelLink(headquarters.whatsapp ?? undefined)}
+                  className="w-fit rounded-sm hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                >
+                  {formatPhone(headquarters.whatsapp ?? undefined)}
+                </a>
+              </address>
             </div>
             <MapEmbed lat={headquarters.geo.lat} lng={headquarters.geo.lng} label={headquarters.cityName} />
           </div>
