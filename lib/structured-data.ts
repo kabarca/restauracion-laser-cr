@@ -14,6 +14,48 @@ export function organizationSchema() {
   };
 }
 
+/**
+ * The company's own LocalBusiness entry, emitted site-wide from the root layout.
+ *
+ * Deliberately NOT derived from the franchise flag. `localBusinessSchema` below is only
+ * ever called from the franchise city route, which builds zero pages while
+ * FRANCHISES_ENABLED is false — so before this existed the site emitted no LocalBusiness
+ * at all, despite being a local service business. Pausing franchises must never again
+ * take the company's own local-business markup down with it.
+ */
+export function headquartersSchema(hq: Franchisee) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": `${SITE_URL}/#business`,
+    name: SITE_NAME,
+    url: SITE_URL,
+    logo: `${SITE_URL}/logo/logo-full.png`,
+    image: `${SITE_URL}/logo/logo-full.png`,
+    telephone: hq.whatsapp ?? WHATSAPP_NUMBER,
+    priceRange: "$$",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: hq.address,
+      addressLocality: hq.cityName,
+      addressRegion: "San José",
+      addressCountry: "CR",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: hq.geo.lat,
+      longitude: hq.geo.lng,
+    },
+    // The business travels to the client, so the service area is the country, with the
+    // HQ's own coverage listed explicitly for local relevance.
+    areaServed: [
+      { "@type": "Country", name: "Costa Rica" },
+      ...hq.serviceArea.map((name) => ({ "@type": "City", name })),
+    ],
+    sameAs: [FACEBOOK_URL, INSTAGRAM_URL],
+  };
+}
+
 export function localBusinessSchema(franchisee: Franchisee) {
   return {
     "@context": "https://schema.org",

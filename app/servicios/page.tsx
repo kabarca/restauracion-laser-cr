@@ -11,6 +11,7 @@ import { services, getFaqsByCategory } from "@/lib/content";
 import { servicesItemListSchema, faqPageSchema } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/servicios" },
   title: "Servicios de limpieza láser",
   description:
     "Remoción de óxido, pintura, grafiti, moho, grasa y más — limpieza láser industrial sin químicos ni abrasivos en Costa Rica.",
@@ -26,8 +27,9 @@ export default function ServiciosPage() {
       <section className="bg-bg pb-16 pt-32 sm:pt-40">
         <Container className="flex flex-col items-center gap-6 text-center">
           <SectionHeading
+            as="h1"
             eyebrow="Servicios"
-            title="Un método, muchas aplicaciones"
+            title="Servicios de limpieza láser en Costa Rica"
             subtitle="La misma tecnología láser, calibrada para cada tipo de superficie y contaminante. Sin químicos, sin abrasivos, sin dañar el material base."
             align="center"
           />

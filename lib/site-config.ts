@@ -1,5 +1,12 @@
 export const SITE_NAME = "Restauración Láser";
-export const SITE_URL = "https://restauracionlaser.cr";
+/**
+ * Canonical origin. MUST be the www host: the apex 308-redirects to www, and Google
+ * independently picked www as the canonical for the homepage. Using the apex here fed
+ * redirecting URLs into sitemap.xml, robots.txt, metadataBase and every JSON-LD @id,
+ * which left /servicios, /tecnologia and /sobre-nosotros undiscovered by Google
+ * ("URL is unknown to Google" in Search Console, 2026-12-08).
+ */
+export const SITE_URL = "https://www.restauracionlaser.cr";
 
 /** GA4 measurement ID. Override per-environment with NEXT_PUBLIC_GA_MEASUREMENT_ID. */
 export const GA_MEASUREMENT_ID =

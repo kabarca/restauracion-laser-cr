@@ -4,6 +4,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContractAcceptanceForm } from "@/components/contract/ContractAcceptanceForm";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contrato" },
   title: "Contrato de Aceptación y Resguardo",
   description:
     "Términos, condiciones, alcance del servicio y matriz de responsabilidades de Restauración Láser.",
@@ -44,6 +45,7 @@ export default function ContratoPage() {
     <section className="pb-24 pt-32 sm:pt-40">
       <Container className="flex flex-col gap-14">
         <SectionHeading
+          as="h1"
           eyebrow="Términos, condiciones y alcance del servicio"
           title="Contrato de Aceptación y Resguardo"
           subtitle="Con el objetivo de brindar un servicio seguro, eficiente y enfocado exclusivamente en la máxima calidad del resultado, nuestro personal se limitará estrictamente al alcance contratado."

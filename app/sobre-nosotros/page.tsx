@@ -8,6 +8,7 @@ import { FRANCHISES_ENABLED } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp/WhatsAppButton";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/sobre-nosotros" },
   title: "Sobre nosotros",
   description:
     "Restauración Láser combina tecnología láser de marca propia con un servicio de restauración pensado para Costa Rica.",

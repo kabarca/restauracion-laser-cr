@@ -7,6 +7,7 @@ import { WhatsAppButton } from "@/components/whatsapp/WhatsAppButton";
 import { franchisees } from "@/lib/content";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contacto" },
   title: "Contacto",
   description: "Escribinos por WhatsApp o dejanos un mensaje — te respondemos a la brevedad.",
 };
@@ -18,6 +19,7 @@ export default function ContactoPage() {
     <section className="pb-24 pt-32 sm:pt-40">
       <Container className="flex flex-col gap-14">
         <SectionHeading
+          as="h1"
           eyebrow="Contacto"
           title="Hablemos"
           subtitle="La forma más rápida de contactarnos es por WhatsApp. También podés escribirnos por este formulario."

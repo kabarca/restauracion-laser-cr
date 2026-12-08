@@ -9,6 +9,7 @@ import { ButtonLink } from "@/components/ui/Button";
 import { FRANCHISES_ENABLED } from "@/lib/site-config";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/tecnologia" },
   title: "Tecnología",
   description:
     "Conocé la tecnología detrás de Restauración Láser: un sistema láser pulsado de 300W de marca propia, con ficha técnica completa.",

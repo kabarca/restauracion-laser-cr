@@ -17,6 +17,7 @@ import { faqPageSchema, availableTerritoriesItemListSchema } from "@/lib/structu
 import { FRANCHISES_ENABLED } from "@/lib/site-config";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/franquicias" },
   title: "Franquicias de limpieza láser",
   description:
     "Abrí tu propia franquicia Restauración Láser en Costa Rica: territorio exclusivo, equipo de marca propia y capacitación certificada desde $19,500 USD.",

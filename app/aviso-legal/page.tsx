@@ -3,6 +3,7 @@ import { Container } from "@/components/ui/Container";
 import { SITE_NAME, SITE_URL } from "@/lib/site-config";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/aviso-legal" },
   title: "Aviso Legal",
   description: `Aviso legal y condiciones de uso del sitio web de ${SITE_NAME}.`,
 };

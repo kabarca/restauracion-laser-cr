@@ -3,6 +3,7 @@ import { Container } from "@/components/ui/Container";
 import { WhatsAppButton } from "@/components/whatsapp/WhatsAppButton";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/recursos" },
   title: "Recursos",
   robots: { index: false, follow: false },
 };

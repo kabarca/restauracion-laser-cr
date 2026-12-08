@@ -3,6 +3,7 @@ import { Container } from "@/components/ui/Container";
 import { SITE_NAME } from "@/lib/site-config";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/politica-de-privacidad" },
   title: "Política de Privacidad",
   description: `Cómo ${SITE_NAME} recopila, usa y protege tus datos personales, conforme a la Ley 8968 de Costa Rica.`,
 };

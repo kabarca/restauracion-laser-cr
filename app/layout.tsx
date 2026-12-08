@@ -6,7 +6,8 @@ import { SmoothScrollProvider } from "@/components/layout/SmoothScrollProvider";
 import { WhatsAppFloatingCTA } from "@/components/whatsapp/WhatsAppFloatingCTA";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
-import { organizationSchema } from "@/lib/structured-data";
+import { headquartersSchema, organizationSchema } from "@/lib/structured-data";
+import { franchisees } from "@/lib/content";
 import { SITE_URL } from "@/lib/site-config";
 import "./globals.css";
 
@@ -21,6 +22,9 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
+/** Sede central — drives the site-wide LocalBusiness markup. */
+const headquarters = franchisees.find((f) => f.isHeadquarters);
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
@@ -29,6 +33,10 @@ export const metadata: Metadata = {
   },
   description:
     "Limpieza láser profesional para óxido, pintura, grafiti y más, en todo Costa Rica.",
+  // Serves the homepage. Every other route overrides this in its own metadata export —
+  // an inherited "/" canonical on a sub-page would de-index it, so a new page MUST
+  // declare its own `alternates.canonical`.
+  alternates: { canonical: "/" },
 };
 
 export default function RootLayout({
@@ -48,6 +56,7 @@ export default function RootLayout({
           Saltar al contenido
         </a>
         <JsonLd data={organizationSchema()} />
+        {headquarters && <JsonLd data={headquartersSchema(headquarters)} />}
         <GoogleAnalytics />
         <SmoothScrollProvider>
           <Header />
