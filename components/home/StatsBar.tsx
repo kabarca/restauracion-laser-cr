@@ -11,7 +11,9 @@ const STATS = [
         { value: `${getCostaRicaTerritories().length}`, label: "Territorios en Costa Rica" },
       ]
     : []),
-  { value: "300W", label: "Potencia del láser" },
+  // Three machines in the fleet — 120W, 300W and 500W — so the stat is the range
+  // the operation covers, not any single unit.
+  { value: "120–500W", label: "Potencia del láser" },
 ];
 
 export function StatsBar() {

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/tecnologia" },
   title: "Tecnología",
   description:
-    "Conocé la tecnología detrás de Restauración Láser: un sistema láser pulsado de 300W de marca propia, con ficha técnica completa.",
+    "Conocé la tecnología detrás de Restauración Láser: equipos de láser pulsado de 120W, 300W y 500W de marca propia, con ficha técnica completa.",
 };
 
 const LASER_PHYSICS_STEPS: PhysicsStep[] = [

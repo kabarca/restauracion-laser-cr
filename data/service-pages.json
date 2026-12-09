@@ -93,8 +93,8 @@
         "answer": "No utiliza abrasivos, agua ni solventes químicos, por lo que no produce residuos secundarios que barrer o desechar. Las micropartículas vaporizadas se capturan en el momento mediante un sistema de extracción y filtración localizada."
       },
       {
-        "question": "¿Qué potencia de equipo se usa para este trabajo?",
-        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. Para óxido se usa un pulso que la capa de corrosión absorbe y el metal sano refleja."
+        "question": "¿Qué equipo se usa para este trabajo?",
+        "answer": "Trabajamos con tres equipos de láser pulsado —120W, 300W y 500W— y el que entra a cada trabajo lo define el sustrato, no el tipo de servicio. En óxido usamos los dos extremos según la pieza. Para estructura pesada, escama gruesa y corrosión industrial va el de 500W, que es donde rinde el tiempo. Para lámina delgada —carrocería, piezas de vehículo, herrajes finos— usamos el de 120W, porque en una chapa de menos de un milímetro la prioridad es no meter energía de más. Sobre esa base se calibra lo demás: frecuencia, ancho de pulso, velocidad de escaneo y patrón."
       },
       {
         "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
@@ -224,8 +224,8 @@
         "answer": "Sí. El proceso es completamente seco y no deja residuos grasosos ni químicos que deban lavarse o neutralizarse antes de aplicar la nueva base o pintura."
       },
       {
-        "question": "¿Qué potencia de equipo se usa para este trabajo?",
-        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En recubrimientos el parámetro se ajusta al color y la composición de la capa, que es lo que define cuánta energía absorbe."
+        "question": "¿Qué equipo se usa para este trabajo?",
+        "answer": "Trabajamos con tres equipos de láser pulsado —120W, 300W y 500W— y el que entra a cada trabajo lo define el sustrato, no el tipo de servicio. En recubrimientos el de 300W cubre la mayoría de los casos. Cuando la capa es industrial, muy gruesa o de varios acabados duros encima, pasamos al de 500W para que el trabajo rinda; sobre madera o pieza delicada bajamos al de 120W. Además del equipo se calibra el parámetro según el color y la composición de la capa, que es lo que define cuánta energía absorbe."
       },
       {
         "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
@@ -336,8 +336,8 @@
         "answer": "En muros de concreto arquitectónico, piedra o ladrillo visto, generalmente no es necesario repintar, ya que se recupera el acabado original del material. Si el grafiti estaba sobre una pared ya pintada, podemos retirar el aerosol o preparar el área puntual para retocar."
       },
       {
-        "question": "¿Qué potencia de equipo se usa para este trabajo?",
-        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En fachada el ajuste se hace por material: piedra, concreto y ladrillo se trabajan con parámetros distintos aunque estén en el mismo muro."
+        "question": "¿Qué equipo se usa para este trabajo?",
+        "answer": "Trabajamos con tres equipos de láser pulsado —120W, 300W y 500W— y el que entra a cada trabajo lo define el sustrato, no el tipo de servicio. En fachada el de 300W es el que usamos casi siempre: tiene rendimiento para un muro completo sin ser agresivo con el mineral. Sobre piedra histórica, material muy poroso o un elemento frágil bajamos al de 120W. El ajuste fino se hace por material: piedra, concreto y ladrillo se trabajan con parámetros distintos aunque estén en el mismo muro."
       },
       {
         "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
@@ -444,8 +444,8 @@
         "answer": "Sí. Al no usar agua ni generar lodo, y al contar con extracción localizada de partículas, podemos trabajar en muros interiores, vigas o detalles arquitectónicos sin manchar pisos ni mobiliario cercano."
       },
       {
-        "question": "¿Qué potencia de equipo se usa para este trabajo?",
-        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En material poroso el parámetro se calibra para eliminar la materia orgánica sin abrir el poro del sustrato."
+        "question": "¿Qué equipo se usa para este trabajo?",
+        "answer": "Trabajamos con tres equipos de láser pulsado —120W, 300W y 500W— y el que entra a cada trabajo lo define el sustrato, no el tipo de servicio. En moho y biofilm usamos el de 300W, que da el rendimiento necesario para muros y terrazas completas. Sobre piedra delicada o un elemento con valor patrimonial bajamos al de 120W. En material poroso el parámetro se calibra para eliminar la materia orgánica sin abrir el poro del sustrato."
       },
       {
         "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
@@ -556,8 +556,8 @@
         "answer": "Utilizamos extractores de humos con filtración especializada junto al cabezal de trabajo para capturar los vapores y mantener limpio el aire del taller o planta."
       },
       {
-        "question": "¿Qué potencia de equipo se usa para este trabajo?",
-        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En maquinaria el ajuste busca volatilizar el depósito orgánico sin actuar sobre el metal de la pieza."
+        "question": "¿Qué equipo se usa para este trabajo?",
+        "answer": "Trabajamos con tres equipos de láser pulsado —120W, 300W y 500W— y el que entra a cada trabajo lo define el sustrato, no el tipo de servicio. En maquinaria el de 300W resuelve la mayoría de los casos. Cuando la grasa está carbonizada y endurecida por calor sobre pieza industrial pesada usamos el de 500W, porque ese depósito es el que más tiempo toma. El ajuste busca volatilizar el depósito orgánico sin actuar sobre el metal de la pieza."
       },
       {
         "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
@@ -663,8 +663,8 @@
         "answer": "Sí. Al eliminar la abrasión manual con cepillos, piedras o granallado, se reduce el desgaste prematuro del herramental y disminuyen los defectos de desmoldeo o rebabas en las piezas producidas."
       },
       {
-        "question": "¿Qué potencia de equipo se usa para este trabajo?",
-        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En molde se trabaja con parámetros conservadores: el objetivo es no tocar el acero de la cavidad, así que se prioriza control sobre velocidad."
+        "question": "¿Qué equipo se usa para este trabajo?",
+        "answer": "Trabajamos con tres equipos de láser pulsado —120W, 300W y 500W— y el que entra a cada trabajo lo define el sustrato, no el tipo de servicio. En molde usamos el de 300W con parámetros conservadores, y deliberadamente no subimos al de 500W sobre una cavidad mecanizada: el objetivo es no tocar el acero, así que se prioriza control sobre velocidad. En inserto fino o grabado muy delicado bajamos al de 120W."
       },
       {
         "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
@@ -775,8 +775,8 @@
         "answer": "Sí. Al no haber presión ni fricción, es ideal para restaurar tallados complejos, molduras y mobiliario de alto valor donde el lijado manual sería lento o destruiría los detalles."
       },
       {
-        "question": "¿Qué potencia de equipo se usa para este trabajo?",
-        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. La madera es el material más sensible que tratamos, así que se usa menos energía por pulso y más pasadas, siempre con prueba previa."
+        "question": "¿Qué equipo se usa para este trabajo?",
+        "answer": "Trabajamos con tres equipos de láser pulsado —120W, 300W y 500W— y el que entra a cada trabajo lo define el sustrato, no el tipo de servicio. En madera usamos el de 120W, el más bajo del parque, porque es el material más sensible que tratamos: menos energía por pulso y más pasadas. Nunca entramos a una pieza de madera con el equipo de 500W. La calibración exacta sale de una prueba previa en un área discreta, que define potencia y velocidad para esa madera en particular."
       },
       {
         "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
@@ -883,8 +883,8 @@
         "answer": "Trabajamos con sistemas de extracción y filtración HEPA y carbón activado directamente en el punto de ablación para evitar que el hollín vuelva a dispersarse en el inmueble."
       },
       {
-        "question": "¿Qué potencia de equipo se usa para este trabajo?",
-        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En hollín el pulso se ajusta al sustrato debajo —madera, ladrillo o piedra— porque el carbón absorbe parecido en todos, pero el material no."
+        "question": "¿Qué equipo se usa para este trabajo?",
+        "answer": "Trabajamos con tres equipos de láser pulsado —120W, 300W y 500W— y el que entra a cada trabajo lo define el sustrato, no el tipo de servicio. En hollín el equipo depende de qué hay debajo del carbón: sobre viga de madera vista o elemento patrimonial usamos el de 120W; sobre mampostería, ladrillo refractario y metal, el de 300W. El carbón absorbe de forma parecida en todos los sustratos, pero el material debajo no, y por eso se elige el equipo por el sustrato y no por el contaminante."
       },
       {
         "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
@@ -992,8 +992,8 @@
         "answer": "Sí. No emplea ácidos, solventes ni abrasivos que puedan reaccionar químicamente con la piedra o el metal a largo plazo, y opera sin generar aguas residuales en sitios patrimoniales o museográficos."
       },
       {
-        "question": "¿Qué potencia de equipo se usa para este trabajo?",
-        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En pieza histórica la calibración se documenta y se aprueba con el responsable del proyecto antes de intervenir la obra completa."
+        "question": "¿Qué equipo se usa para este trabajo?",
+        "answer": "Trabajamos con tres equipos de láser pulsado —120W, 300W y 500W— y el que entra a cada trabajo lo define el sustrato, no el tipo de servicio. En patrimonio usamos el de 120W por criterio, no por limitación: en una pieza irremplazable se trabaja con la menor energía que logre el resultado, por capas y con revisión. La calibración se documenta y se aprueba con el responsable del proyecto antes de intervenir la obra completa."
       },
       {
         "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
