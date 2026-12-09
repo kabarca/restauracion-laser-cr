@@ -1,0 +1,650 @@
+{
+  "remocion-de-oxido": {
+    "metaTitle": "Remoción de óxido con láser en Costa Rica",
+    "metaDescription": "Eliminamos óxido y corrosión de estructuras, portones y maquinaria sin sandblasting ni químicos. Servicio en sitio en todo Costa Rica. Pedí tu cotización.",
+    "lede": "El óxido no se detiene solo. Cada capa de corrosión retiene humedad contra el metal y acelera la siguiente, hasta que la pieza pierde sección y hay que reemplazarla. La limpieza láser corta ese ciclo: vaporiza el óxido capa por capa y deja el metal base listo para proteger, sin tocar la pieza físicamente.",
+    "problem": [
+      "En Costa Rica la corrosión avanza rápido. La humedad relativa alta durante buena parte del año, la salinidad en Guanacaste y el Pacífico, y los ciclos de lluvia y sol del Valle Central atacan el metal expuesto todo el año, no por temporadas.",
+      "Los métodos tradicionales resuelven el óxido a costa del metal. El sandblasting arranca material junto con la corrosión y deja un perfil que cambia la tolerancia de la pieza; los convertidores químicos dejan residuo que hay que neutralizar y desechar; la lija mecánica es lenta y no llega a esquinas, roscas ni uniones soldadas."
+    ],
+    "method": [
+      "El pulso láser es absorbido por el óxido, no por el metal sano debajo. La capa de corrosión se calienta de golpe y se vaporiza, mientras el sustrato —que refleja esa longitud de onda— queda prácticamente intacto. Por eso se puede controlar cuánto se remueve: una pasada superficial para óxido ligero, varias para escama gruesa.",
+      "El proceso es sin contacto y sin consumibles. No hay arena que recoger, no hay solvente que neutralizar y no hay enmascarado de las partes que no se tocan. El residuo es polvo de óxido que se captura por extracción, lo que permite trabajar en talleres activos y cerca de equipo sensible."
+    ],
+    "applications": [
+      "Estructura metálica y vigas de nave industrial con escama y corrosión avanzada",
+      "Portones, rejas y barandas residenciales oxidadas por humedad y brisa marina",
+      "Maquinaria y piezas de planta que no pueden desarmarse ni trasladarse",
+      "Equipo y herrajes en zona costera de Guanacaste y el Pacífico, con corrosión salina",
+      "Preparación de superficie antes de pintar o aplicar recubrimiento protector",
+      "Piezas con rosca, soldadura o geometría fina donde el abrasivo no entra sin dañar"
+    ],
+    "substrates": [
+      "Acero al carbono",
+      "Acero inoxidable",
+      "Hierro fundido",
+      "Aluminio",
+      "Piezas galvanizadas"
+    ],
+    "comparison": {
+      "traditional": "Sandblasting",
+      "rows": [
+        {
+          "aspect": "Pérdida de material base",
+          "laser": "Prácticamente nula — proceso sin contacto",
+          "traditional": "Desgaste medible, cambia la tolerancia"
+        },
+        {
+          "aspect": "Residuo generado",
+          "laser": "Polvo de óxido capturado por extracción",
+          "traditional": "Arena contaminada que hay que desechar"
+        },
+        {
+          "aspect": "Trabajo en sitio",
+          "laser": "Sí, sin aislar el área por completo",
+          "traditional": "Requiere confinamiento y limpieza posterior"
+        },
+        {
+          "aspect": "Geometría fina y roscas",
+          "laser": "Se trabaja sin enmascarar",
+          "traditional": "Difícil de controlar, redondea filos"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿El láser deja el metal listo para pintar?",
+        "answer": "Sí. Al remover el óxido sin dejar residuo químico ni arena incrustada, la superficie queda limpia y con buen anclaje para primer o recubrimiento. Recomendamos aplicar la protección el mismo día, porque el acero recién limpio vuelve a oxidarse si se deja expuesto a la humedad."
+      },
+      {
+        "question": "¿Sirve si la pieza ya perdió material por corrosión?",
+        "answer": "El láser remueve el óxido, pero no devuelve el metal que la corrosión ya se comió. En piezas con pérdida de sección evaluamos primero si la estructura todavía cumple: si sirve, la limpiamos y protegemos; si no, lo decimos antes de empezar."
+      },
+      {
+        "question": "¿Pueden trabajar sin desmontar la estructura?",
+        "answer": "En la mayoría de casos sí. Llevamos el equipo al sitio y trabajamos sobre la pieza montada, que es justamente la ventaja frente al sandblasting en planta activa o en una casa habitada."
+      }
+    ],
+    "related": [
+      "remocion-de-pintura-y-recubrimientos",
+      "remocion-de-grasa-y-aceite",
+      "restauracion-patrimonial"
+    ]
+  },
+  "remocion-de-pintura-y-recubrimientos": {
+    "metaTitle": "Decapado láser: remoción de pintura y recubrimientos",
+    "metaDescription": "Removemos pintura, barniz y recubrimientos industriales capa por capa, sin decapantes químicos ni daño al sustrato. Servicio en sitio en Costa Rica.",
+    "lede": "Quitar pintura casi siempre daña lo que está debajo. El decapante químico penetra y mancha, la lija redondea filos y el abrasivo deja perfil donde no debería haberlo. El láser remueve el recubrimiento capa por capa y se detiene donde vos decidís.",
+    "problem": [
+      "El problema del decapado tradicional no es remover la pintura: es remover solo la pintura. Un decapante químico no distingue entre capas, se mete en juntas y porosidades, y obliga a neutralizar y enjuagar toda la pieza antes de repintar.",
+      "En piezas con valor —una ventanería de perfil fino, una pieza de maquinaria con marcas de fábrica, un mueble de herrería— el método agresivo cuesta más de lo que ahorra, porque el daño al sustrato es permanente."
+    ],
+    "method": [
+      "Cada capa de recubrimiento absorbe la energía del pulso de forma distinta según su color y composición. Eso permite trabajar por capas: remover una mano de pintura y dejar el primer intacto, o bajar hasta el sustrato limpio, según lo que necesite el proyecto.",
+      "No hay inmersión, no hay enjuague y no hay tiempo de secado. La pieza queda lista para inspección o repintado al terminar la pasada, lo que acorta el ciclo frente a un decapado químico que necesita neutralizado y secado antes de continuar."
+    ],
+    "applications": [
+      "Preparación de superficie antes de repintar estructura o maquinaria",
+      "Remoción de recubrimiento industrial deteriorado sin perfilar el sustrato",
+      "Ventanería, herrería y portones con capas acumuladas de pintura vieja",
+      "Piezas históricas o de colección donde el decapante químico no es opción",
+      "Remoción selectiva: quitar una capa y conservar la de abajo",
+      "Limpieza de marcas, logotipos o señalización pintada sobre metal"
+    ],
+    "substrates": [
+      "Acero y hierro",
+      "Aluminio",
+      "Concreto",
+      "Piedra",
+      "Madera (con parámetros reducidos)"
+    ],
+    "comparison": {
+      "traditional": "Decapante químico",
+      "rows": [
+        {
+          "aspect": "Control por capa",
+          "laser": "Se puede detener en la capa deseada",
+          "traditional": "Penetra todas las capas a la vez"
+        },
+        {
+          "aspect": "Residuo",
+          "laser": "Partícula seca capturada por extracción",
+          "traditional": "Lodo químico que requiere disposición"
+        },
+        {
+          "aspect": "Preparación posterior",
+          "laser": "Listo para repintar de inmediato",
+          "traditional": "Neutralizado, enjuague y secado"
+        },
+        {
+          "aspect": "Riesgo para el operario y el entorno",
+          "laser": "Sin vapores de solvente",
+          "traditional": "Vapores y contacto con cáusticos"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿Pueden quitar una sola capa y dejar las de abajo?",
+        "answer": "Sí, es una de las ventajas reales del método. Ajustando potencia y número de pasadas se remueve el acabado superior y se conserva el primer o una capa histórica. Siempre hacemos una prueba en un área pequeña para calibrar antes de trabajar la pieza completa."
+      },
+      {
+        "question": "¿Funciona con pintura en polvo o recubrimientos epóxicos?",
+        "answer": "Sí, aunque son más duros que una pintura convencional y toman más tiempo por metro cuadrado. En la evaluación inicial probamos el recubrimiento real para darte un estimado de tiempo que no se mueva después."
+      },
+      {
+        "question": "¿Qué pasa con la pintura con plomo?",
+        "answer": "El láser no la dispersa como sí lo hace el lijado o el abrasivo: el material se captura en el sistema de extracción en lugar de quedar suspendido en el aire. Aun así, lo tratamos como residuo especial y coordinamos su disposición con el cliente antes de empezar."
+      }
+    ],
+    "related": [
+      "remocion-de-oxido",
+      "restauracion-de-madera-y-teca",
+      "restauracion-patrimonial"
+    ]
+  },
+  "remocion-de-grafiti": {
+    "metaTitle": "Remoción de grafiti sin dañar la fachada",
+    "metaDescription": "Limpiamos grafiti de piedra, concreto y fachadas históricas sin solventes ni abrasivos, sin dejar sombra del rayado. Servicio en sitio en Costa Rica.",
+    "lede": "El problema del grafiti rara vez es la primera limpieza: es la sombra que queda después. El solvente empuja el pigmento hacia adentro del poro y el abrasivo deja un parche más claro que el resto del muro. El láser saca la pintura de la superficie sin abrir el poro ni cambiar la textura.",
+    "problem": [
+      "Una fachada de piedra, concreto expuesto o mampostería es porosa. Cuando se aplica solvente sobre un rayado, parte del pigmento se disuelve y migra hacia el interior del material, donde ya no se puede alcanzar: por eso meses después sigue viéndose el contorno de lo que se limpió.",
+      "La hidrolavadora a presión alta tiene el problema opuesto: no penetra, pero erosiona. Deja una zona visiblemente más limpia y más desgastada que el resto de la fachada, lo que en un edificio con pátina uniforme se nota tanto como el grafiti."
+    ],
+    "method": [
+      "El pulso remueve la capa de pintura que está sobre la superficie sin empujarla hacia el poro y sin erosionar el sustrato. Como la energía se ajusta al material, se puede limpiar piedra blanda, concreto y ladrillo con parámetros distintos en la misma fachada.",
+      "Al no usar agua a presión ni solvente, no hay escurrimiento sobre la acera, ni líquido que llegue al suelo o al alcantarillado. Eso simplifica el trabajo en local comercial sobre vía pública, donde cerrar el frente para contener agua no siempre es viable."
+    ],
+    "applications": [
+      "Fachadas de local comercial rayadas de forma recurrente",
+      "Muros de piedra, concreto expuesto y mampostería",
+      "Edificios con valor patrimonial donde el solvente está descartado",
+      "Señalización, cortinas metálicas y mobiliario urbano",
+      "Limpieza de etiquetas, adhesivos y residuo de pegamento",
+      "Remoción de sombra o 'fantasma' dejado por una limpieza anterior"
+    ],
+    "substrates": [
+      "Piedra natural",
+      "Concreto expuesto",
+      "Ladrillo",
+      "Mampostería",
+      "Metal pintado"
+    ],
+    "comparison": {
+      "traditional": "Solvente y presión",
+      "rows": [
+        {
+          "aspect": "Sombra residual",
+          "laser": "No empuja pigmento hacia el poro",
+          "traditional": "Deja contorno visible con el tiempo"
+        },
+        {
+          "aspect": "Textura de la fachada",
+          "laser": "Se conserva, sin zona erosionada",
+          "traditional": "Parche más limpio y más desgastado"
+        },
+        {
+          "aspect": "Escurrimiento",
+          "laser": "Sin agua ni solvente sobre la acera",
+          "traditional": "Requiere contener y desviar el líquido"
+        },
+        {
+          "aspect": "Superficie porosa",
+          "laser": "Parámetro ajustado por material",
+          "traditional": "El poro absorbe el solvente"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿Va a quedar una mancha donde estaba el grafiti?",
+        "answer": "Ese es justamente el resultado que buscamos evitar. Como no usamos solvente que empuje el pigmento ni presión que erosione, la zona limpia conserva la textura y el tono del resto de la fachada. En muros que ya fueron limpiados con químico antes, a veces queda sombra previa: eso lo evaluamos y lo decimos antes de cotizar."
+      },
+      {
+        "question": "¿Sirve si el rayado lleva años ahí?",
+        "answer": "Sí, aunque un grafiti antiguo sobre material poroso suele requerir más pasadas que uno reciente. El tiempo juega en contra sobre todo cuando alguien ya intentó quitarlo con químico, porque parte del pigmento puede estar más adentro del poro."
+      },
+      {
+        "question": "¿Pueden aplicar algo para que no vuelva a pasar?",
+        "answer": "Nosotros hacemos la limpieza; la protección antigrafiti es un tratamiento aparte que se aplica sobre la superficie ya limpia. Si te interesa, lo conversamos en la visita técnica para que quede coordinado en una sola intervención."
+      }
+    ],
+    "related": [
+      "remocion-de-moho-y-biofilm",
+      "restauracion-patrimonial",
+      "remocion-de-pintura-y-recubrimientos"
+    ]
+  },
+  "remocion-de-moho-y-biofilm": {
+    "metaTitle": "Remoción de moho y biofilm sin químicos",
+    "metaDescription": "Eliminamos moho, algas y biofilm de fachadas, muros y terrazas sin cloro ni químicos que se filtren al suelo. Servicio en sitio en Costa Rica.",
+    "lede": "En clima tropical el moho no es un problema estético: es un organismo vivo que mantiene humedad contra el material y lo degrada desde la superficie. Limpiarlo con cloro lo blanquea sin matar la raíz, y vuelve en cuestión de semanas.",
+    "problem": [
+      "Costa Rica le da al biofilm todo lo que necesita: humedad sostenida, sombra y temperatura estable. En fachadas sur, muros bajo alero y terrazas con poca ventilación, el crecimiento vuelve temporada tras temporada aunque se lave con frecuencia.",
+      "El cloro y los fungicidas de uso común atacan el color, no el organismo completo, y escurren hacia el suelo, el jardín y el alcantarillado. En una propiedad con zonas verdes o cerca de una quebrada, eso convierte una limpieza de fachada en un problema ambiental."
+    ],
+    "method": [
+      "El pulso láser elimina la materia orgánica por completo —no la decolora— incluyendo la capa de raíz que queda anclada en el poro del material y que es la que permite que el crecimiento vuelva rápido.",
+      "No se usa agua, así que no hay escurrimiento ni se satura de humedad un muro que ya tiene problema de humedad. En un material poroso eso importa: mojar la fachada para limpiarla es, muchas veces, alimentar el siguiente ciclo."
+    ],
+    "applications": [
+      "Fachadas y muros exteriores con manchas verdes y negras recurrentes",
+      "Terrazas, aceras y rodapiés con algas y capa resbalosa",
+      "Muros de retención y tapias bajo sombra permanente",
+      "Techos, aleros y cornisas con biofilm acumulado",
+      "Propiedades con zonas verdes o cercanas a cuerpos de agua",
+      "Piedra y concreto donde el cloro ya decoloró el material"
+    ],
+    "substrates": [
+      "Concreto",
+      "Piedra natural",
+      "Ladrillo",
+      "Mampostería",
+      "Madera exterior"
+    ],
+    "comparison": {
+      "traditional": "Cloro e hidrolavado",
+      "rows": [
+        {
+          "aspect": "Efecto sobre el organismo",
+          "laser": "Elimina incluida la capa de raíz",
+          "traditional": "Decolora en superficie, la raíz queda"
+        },
+        {
+          "aspect": "Reaparición",
+          "laser": "Ciclo de retorno notablemente más largo",
+          "traditional": "Suele volver en semanas o meses"
+        },
+        {
+          "aspect": "Impacto ambiental",
+          "laser": "Sin químico que escurra al suelo",
+          "traditional": "Escurrimiento hacia jardín y drenaje"
+        },
+        {
+          "aspect": "Humedad añadida",
+          "laser": "Proceso seco",
+          "traditional": "Satura un muro ya húmedo"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿Cada cuánto hay que repetir la limpieza?",
+        "answer": "Depende de la exposición: un muro con sol directo y ventilación puede durar años, mientras que una pared sur bajo sombra constante vuelve a colonizarse antes. Como removemos la capa de raíz y no solo el color, el ciclo es bastante más largo que con cloro, pero en clima tropical ninguna limpieza es permanente."
+      },
+      {
+        "question": "¿Daña las plantas o el jardín alrededor?",
+        "answer": "No hay químico que escurra ni agua contaminada que llegue a la tierra, que es la razón principal por la que muchos clientes con zonas verdes nos buscan. El residuo orgánico se captura por extracción durante el trabajo."
+      },
+      {
+        "question": "¿Resuelve el problema de humedad del muro?",
+        "answer": "No, y es importante decirlo: si el moho vuelve rápido suele haber una causa de fondo —filtración, canoa rota, falta de ventilación— que la limpieza no corrige. Lo señalamos cuando lo detectamos, para que no pagues una limpieza que se va a perder."
+      }
+    ],
+    "related": [
+      "remocion-de-grafiti",
+      "restauracion-de-madera-y-teca",
+      "restauracion-patrimonial"
+    ]
+  },
+  "remocion-de-grasa-y-aceite": {
+    "metaTitle": "Limpieza de maquinaria: remoción de grasa y aceite",
+    "metaDescription": "Desengrasamos maquinaria y piezas industriales sin desarmar el equipo ni usar solventes. Servicio en sitio para planta y taller en Costa Rica.",
+    "lede": "Desengrasar una máquina normalmente significa pararla, desarmarla y lavarla con solvente. El láser permite limpiar la pieza montada, en seco, y devolver el equipo a operación el mismo día.",
+    "problem": [
+      "En mantenimiento industrial el costo real no es la limpieza: es el paro. Desarmar un reductor, un molde o un tren de engranes para lavarlo implica horas de técnico, riesgo de error en el rearmado y una línea detenida mientras tanto.",
+      "El desengrasante por inmersión además arrastra consigo lo que no debería: deteriora sellos y empaques, deja residuo en cavidades que luego contamina el lubricante nuevo, y genera un volumen de solvente usado que hay que almacenar y desechar."
+    ],
+    "method": [
+      "La grasa y el aceite absorben el pulso y se volatilizan; el metal debajo lo refleja y queda intacto. Como el proceso es sin contacto, se puede limpiar alrededor de sellos, roscas y superficies de apoyo sin desmontarlas.",
+      "El residuo se captura por extracción en lugar de quedar como líquido contaminado. Para una planta eso cambia la logística: no hay tanque de solvente usado ni trámite de disposición asociado a cada mantenimiento."
+    ],
+    "applications": [
+      "Reductores, cajas de engranes y transmisiones sin desmontar",
+      "Piezas y bancadas con grasa carbonizada por calor",
+      "Equipo en zona franca y planta de manufactura con paro limitado",
+      "Superficies de apoyo y bridas antes de inspección o soldadura",
+      "Limpieza previa a inspección no destructiva o medición dimensional",
+      "Herramienta y matricería con acumulación de aceite y viruta"
+    ],
+    "substrates": [
+      "Acero",
+      "Hierro fundido",
+      "Aluminio",
+      "Acero inoxidable",
+      "Bronce"
+    ],
+    "comparison": {
+      "traditional": "Desengrasante y solvente",
+      "rows": [
+        {
+          "aspect": "Desmontaje",
+          "laser": "Se limpia la pieza montada",
+          "traditional": "Suele requerir desarmar el equipo"
+        },
+        {
+          "aspect": "Sellos y empaques",
+          "laser": "Sin inmersión que los deteriore",
+          "traditional": "El solvente ataca elastómeros"
+        },
+        {
+          "aspect": "Residuo",
+          "laser": "Capturado en seco por extracción",
+          "traditional": "Solvente usado que hay que desechar"
+        },
+        {
+          "aspect": "Tiempo de paro",
+          "laser": "Equipo de vuelta en operación el mismo día",
+          "traditional": "Desarmado, lavado, secado y rearmado"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿Hay que parar la línea completa?",
+        "answer": "Solo el equipo que se va a intervenir, y normalmente por menos tiempo que un desengrase convencional porque no hay desarmado ni secado. Coordinamos la ventana con mantenimiento para entrar en paro programado siempre que se pueda."
+      },
+      {
+        "question": "¿Sirve con grasa carbonizada o quemada?",
+        "answer": "Sí, y es uno de los casos donde más se nota la diferencia: el depósito endurecido por calor es justamente el que el desengrasante líquido no levanta sin raspado mecánico. Requiere más pasadas, pero no raya la superficie."
+      },
+      {
+        "question": "¿Afecta la electrónica o los sensores del equipo?",
+        "answer": "No trabajamos directamente sobre componentes electrónicos. En equipo con sensores o cableado cercano protegemos o retiramos esos elementos antes de empezar, y lo definimos en la visita técnica."
+      }
+    ],
+    "related": [
+      "limpieza-de-moldes-de-inyeccion",
+      "remocion-de-oxido",
+      "remocion-de-hollin"
+    ]
+  },
+  "limpieza-de-moldes-de-inyeccion": {
+    "metaTitle": "Limpieza de moldes de inyección con láser",
+    "metaDescription": "Limpiamos moldes de inyección sin desmontaje completo ni abrasivos, devolviendo la cavidad a su tolerancia original. Servicio en planta en Costa Rica.",
+    "lede": "Un molde no se limpia para que se vea bien: se limpia para que la pieza salga dentro de tolerancia. Cada décima que el abrasivo se lleva de la cavidad es una décima que ya no vuelve.",
+    "problem": [
+      "El residuo de polímero quemado, el desmoldante acumulado y el gaseado se depositan justo donde más importan: en el detalle fino, los venteos y las aristas. Cuando el venteo se tapa, aparecen quemaduras y llenado incompleto en la pieza.",
+      "La limpieza tradicional obliga a elegir entre dos malas opciones: abrasivo o pulido manual, que remueven material de una cavidad mecanizada con tolerancia cerrada, o baño químico, que exige desmontaje completo del molde y días fuera de producción."
+    ],
+    "method": [
+      "El láser remueve el depósito orgánico sin tocar el acero de la cavidad. La geometría, el acabado y las dimensiones se conservan, lo que significa que el molde vuelve a producción con la misma tolerancia con la que salió de mecanizado.",
+      "Al ser un proceso sin contacto y sin líquido, se puede trabajar el molde montado en la máquina o con desmontaje parcial. Los venteos y canales finos se limpian sin riesgo de redondear el filo que define el detalle de la pieza."
+    ],
+    "applications": [
+      "Moldes de inyección de plástico con residuo quemado en cavidad",
+      "Venteos y canales obstruidos que causan quemadura o llenado incompleto",
+      "Moldes de caucho y silicón con acumulación de desmoldante",
+      "Limpieza entre corridas sin sacar el molde de la máquina",
+      "Matricería y herramental de precisión con depósito carbonizado",
+      "Moldes con textura o grabado fino donde el pulido no es opción"
+    ],
+    "substrates": [
+      "Acero de herramienta",
+      "Acero inoxidable",
+      "Aluminio para molde",
+      "Inserto de berilio-cobre"
+    ],
+    "comparison": {
+      "traditional": "Abrasivo y pulido manual",
+      "rows": [
+        {
+          "aspect": "Tolerancia de la cavidad",
+          "laser": "Se conserva — no remueve acero",
+          "traditional": "Pérdida acumulada con cada limpieza"
+        },
+        {
+          "aspect": "Textura y grabado fino",
+          "laser": "Intactos",
+          "traditional": "El pulido los borra progresivamente"
+        },
+        {
+          "aspect": "Desmontaje",
+          "laser": "Parcial o ninguno",
+          "traditional": "Completo para baño químico"
+        },
+        {
+          "aspect": "Venteos",
+          "laser": "Se destapan sin redondear el filo",
+          "traditional": "Difícil acceso, riesgo de deformar"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿Se puede limpiar el molde montado en la máquina?",
+        "answer": "En muchos casos sí, con desmontaje parcial o ninguno, que es donde más tiempo de producción se recupera. Depende del acceso a la cavidad y del espacio alrededor de la máquina; lo definimos en la visita técnica antes de cotizar."
+      },
+      {
+        "question": "¿Afecta el acabado espejo o la textura grabada?",
+        "answer": "No. El láser remueve el depósito orgánico sin actuar sobre el acero, así que el acabado y la textura quedan como estaban. Es la diferencia principal frente al pulido manual, que inevitablemente va borrando el grabado corrida tras corrida."
+      },
+      {
+        "question": "¿Cuánto tiempo toma frente a una limpieza convencional?",
+        "answer": "Varía con el tamaño del molde y la cantidad de depósito, pero el ahorro grande no está en la limpieza en sí: está en no desmontar, no trasladar y no esperar secado. Te damos el estimado después de ver el molde real."
+      }
+    ],
+    "related": [
+      "remocion-de-grasa-y-aceite",
+      "remocion-de-oxido",
+      "remocion-de-pintura-y-recubrimientos"
+    ]
+  },
+  "restauracion-de-madera-y-teca": {
+    "metaTitle": "Restauración de madera y teca sin lijar",
+    "metaDescription": "Removemos barniz envejecido, manchas y grisado de teca y madera exterior sin el desgaste del lijado, preservando la veta. Servicio en sitio en Costa Rica.",
+    "lede": "Cada lijada se lleva una capa de madera que no vuelve. En una terraza de teca o un mueble con veta figurada, eso significa que la pieza solo aguanta un número limitado de restauraciones antes de perder el carácter que la hacía valiosa.",
+    "problem": [
+      "La madera expuesta en clima tropical envejece por dos frentes: el barniz se craquela y amarillea con el UV, y la humedad deja manchas y grisado en la fibra. Para cuando se decide restaurar, suele haber las dos cosas a la vez.",
+      "El lijado resuelve ambas, pero cobra caro: remueve madera sana junto con el acabado, redondea filos y molduras, levanta la veta blanda en maderas de grano desigual y deja marcas circulares difíciles de corregir en superficies grandes."
+    ],
+    "method": [
+      "El láser vaporiza el barniz y la capa degradada sin arrancar fibra sana. Como la energía se ajusta al material, se puede trabajar una terraza de teca densa y una moldura de madera blanda con parámetros distintos, sin cambiar de herramienta.",
+      "Al no haber contacto mecánico, los filos, las molduras y las juntas conservan su perfil original, y no queda polvo de lijado incrustado en la veta. La madera queda abierta y lista para recibir aceite o sellador."
+    ],
+    "applications": [
+      "Terrazas y decks de teca con barniz craquelado y grisado",
+      "Muebles de madera con acabado amarilleado o manchado",
+      "Puertas, portones y ventanería de madera expuesta",
+      "Molduras, tallados y perfiles donde la lija redondea el detalle",
+      "Vigas y estructura de madera vista con hollín o manchas",
+      "Remoción de mancha de humedad y hongo superficial en fibra"
+    ],
+    "substrates": [
+      "Teca",
+      "Cenízaro",
+      "Pochote",
+      "Laurel",
+      "Madera tratada y maderas duras tropicales"
+    ],
+    "comparison": {
+      "traditional": "Lijado",
+      "rows": [
+        {
+          "aspect": "Pérdida de madera",
+          "laser": "Mínima — se remueve el acabado, no la fibra",
+          "traditional": "Cada pasada se lleva material sano"
+        },
+        {
+          "aspect": "Filos y molduras",
+          "laser": "Conservan su perfil",
+          "traditional": "Se redondean progresivamente"
+        },
+        {
+          "aspect": "Veta",
+          "laser": "Queda limpia y definida",
+          "traditional": "Se levanta la fibra blanda"
+        },
+        {
+          "aspect": "Vida útil de la pieza",
+          "laser": "Más ciclos de restauración posibles",
+          "traditional": "Número limitado de lijadas"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿Quema o oscurece la madera?",
+        "answer": "Con los parámetros correctos, no. La madera es más sensible que el metal, así que siempre calibramos en un área discreta antes de trabajar la pieza completa: esa prueba define potencia y velocidad para esa madera en particular. Es el paso que no nos saltamos nunca en madera."
+      },
+      {
+        "question": "¿Queda lista para aceitar o barnizar?",
+        "answer": "Sí. La superficie queda abierta, sin residuo de barniz viejo ni polvo de lija incrustado en la veta, que es buena base para aceite o sellador. Recomendamos aplicar el acabado pronto, sobre todo en exterior."
+      },
+      {
+        "question": "¿Sirve para madera ya muy grisada o con hongo?",
+        "answer": "El grisado superficial y el hongo en la fibra se remueven bien. Si la humedad ya pudrió la madera en profundidad, eso no se recupera con limpieza: lo evaluamos y te decimos qué parte se restaura y qué parte habría que reponer."
+      }
+    ],
+    "related": [
+      "remocion-de-pintura-y-recubrimientos",
+      "remocion-de-moho-y-biofilm",
+      "remocion-de-hollin"
+    ]
+  },
+  "remocion-de-hollin": {
+    "metaTitle": "Remoción de hollín y limpieza post incendio",
+    "metaDescription": "Eliminamos hollín y residuo de humo de paredes, vigas y chimeneas tras un incendio, sin abrasivos ni químicos. Servicio en sitio en Costa Rica.",
+    "lede": "Después de un incendio, el hollín sigue trabajando. Es ácido, se mete en el poro del material y sigue manchando y oliendo mientras esté ahí. Removerlo pronto y por completo decide cuánto se salva y cuánto hay que reponer.",
+    "problem": [
+      "El residuo de combustión no es solo una capa negra: es carbono fino con compuestos ácidos que penetran piedra, concreto, ladrillo y madera. Mientras permanece, mancha más hondo y mantiene el olor a quemado aunque la superficie se vea limpia.",
+      "Lavar con agua y detergente suele empeorarlo. El hollín se disuelve parcialmente, se corre sobre la superficie y se fija más adentro del poro, convirtiendo una mancha localizada en un velo gris extendido que ya no sale."
+    ],
+    "method": [
+      "El láser remueve el depósito de carbono en seco, sin correrlo ni empujarlo hacia el interior del material. Eso es determinante en superficie porosa, donde el método húmedo fija la mancha en lugar de levantarla.",
+      "Al remover la capa completa, también se va la fuente del olor. En estructura de madera vista y mampostería, permite conservar el material original en lugar de recubrirlo con sellador y pintura para taparlo."
+    ],
+    "applications": [
+      "Paredes, cielos y vigas tras un incendio estructural",
+      "Chimeneas y hogares con hollín acumulado de años",
+      "Piedra y ladrillo de fogón con depósito carbonizado",
+      "Equipo de combustión, calderas y hornos industriales",
+      "Estructura de madera vista con humo y tizne",
+      "Fachadas afectadas por humo de un incendio vecino"
+    ],
+    "substrates": [
+      "Piedra natural",
+      "Ladrillo",
+      "Concreto",
+      "Madera",
+      "Metal"
+    ],
+    "comparison": {
+      "traditional": "Lavado químico",
+      "rows": [
+        {
+          "aspect": "Mancha en poro",
+          "laser": "Se remueve sin correr el residuo",
+          "traditional": "Se fija más adentro al mojarse"
+        },
+        {
+          "aspect": "Olor a quemado",
+          "laser": "Se va con la capa de carbono",
+          "traditional": "Persiste si queda residuo en el poro"
+        },
+        {
+          "aspect": "Material original",
+          "laser": "Se conserva a la vista",
+          "traditional": "Suele terminar sellado y pintado"
+        },
+        {
+          "aspect": "Humedad añadida",
+          "laser": "Proceso seco",
+          "traditional": "Agua sobre material ya comprometido"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿Qué tan rápido hay que actuar después de un incendio?",
+        "answer": "Entre más pronto, mejor. El hollín es ácido y sigue penetrando mientras esté sobre el material, así que las primeras semanas son las que más definen cuánto se recupera. Si ya pasó tiempo, igual se puede trabajar, solo que toma más pasadas."
+      },
+      {
+        "question": "¿Se quita el olor a quemado?",
+        "answer": "En buena medida sí, porque el olor viene del residuo de combustión y al removerlo se va con él. Si el humo alcanzó material absorbente que no se puede limpiar —aislante, gypsum, textiles— esa parte hay que reponerla."
+      },
+      {
+        "question": "¿Trabajan con aseguradoras?",
+        "answer": "Documentamos el estado antes y después y entregamos el detalle del trabajo, que es lo que normalmente piden para un reclamo. La relación con la aseguradora la maneja el cliente; nosotros aportamos el respaldo técnico."
+      }
+    ],
+    "related": [
+      "remocion-de-grasa-y-aceite",
+      "restauracion-patrimonial",
+      "restauracion-de-madera-y-teca"
+    ]
+  },
+  "restauracion-patrimonial": {
+    "metaTitle": "Restauración patrimonial y limpieza de monumentos",
+    "metaDescription": "Conservación y limpieza láser de esculturas, fachadas y piezas históricas para municipalidades, museos e instituciones en Costa Rica.",
+    "lede": "En conservación, el método se juzga por lo que no hace. El láser se usa en patrimonio desde hace décadas precisamente porque permite retirar la costra sin tocar la pátina ni el detalle tallado que hay debajo.",
+    "problem": [
+      "Una pieza histórica expuesta acumula costra negra: contaminación, carbono y sales que se adhieren al material y se endurecen con el tiempo. Esa capa no solo oscurece, también retiene humedad y acelera el deterioro de la piedra.",
+      "Los métodos tradicionales son irreversibles. El abrasivo remueve la costra y, con ella, el detalle tallado y la capa superficial original; el químico penetra en el poro y deja sales que reaparecen meses después. En una pieza irremplazable, el error no tiene vuelta atrás."
+    ],
+    "method": [
+      "La energía del pulso la absorbe la costra oscura, no el material claro debajo, así que el proceso se autolimita: cuando la capa negra desaparece, la piedra deja de absorber y la remoción se detiene. Esa selectividad es la razón por la que se usa en conservación.",
+      "El control es por capa y por zona, sin contacto, sin vibración y sin agua. Permite trabajar relieve, textura y filo original, y detenerse exactamente donde el criterio de conservación lo indique en lugar de donde la herramienta lo permita."
+    ],
+    "applications": [
+      "Esculturas y monumentos en espacio público",
+      "Fachadas de edificios históricos con costra negra",
+      "Piezas de museo y colección institucional",
+      "Elementos arquitectónicos: cornisas, relieves y ornamento",
+      "Lápidas, placas conmemorativas y arte funerario",
+      "Proyectos municipales de recuperación de patrimonio"
+    ],
+    "substrates": [
+      "Piedra caliza",
+      "Mármol",
+      "Granito",
+      "Concreto histórico",
+      "Bronce y metal ornamental",
+      "Ladrillo"
+    ],
+    "comparison": {
+      "traditional": "Abrasivo y químico",
+      "rows": [
+        {
+          "aspect": "Detalle tallado",
+          "laser": "Se conserva — sin contacto mecánico",
+          "traditional": "Se pierde filo y definición"
+        },
+        {
+          "aspect": "Pátina original",
+          "laser": "Se puede conservar deliberadamente",
+          "traditional": "Se remueve junto con la costra"
+        },
+        {
+          "aspect": "Sales residuales",
+          "laser": "No se introducen",
+          "traditional": "El químico deja sales que reaparecen"
+        },
+        {
+          "aspect": "Reversibilidad del error",
+          "laser": "Proceso gradual y autolimitado",
+          "traditional": "Irreversible desde la primera pasada"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿Se puede conservar la pátina y quitar solo la suciedad?",
+        "answer": "Sí, y suele ser justamente el encargo. La pátina es parte del valor histórico de la pieza; la costra negra de contaminación no lo es. El láser permite diferenciarlas y detenerse en el punto que defina el criterio de conservación del proyecto."
+      },
+      {
+        "question": "¿Trabajan con municipalidades e instituciones?",
+        "answer": "Sí. Entendemos que un proyecto institucional necesita documentación del proceso, pruebas previas en área discreta y respaldo técnico del método, y trabajamos con ese estándar desde la primera visita."
+      },
+      {
+        "question": "¿Hacen prueba antes de intervenir la pieza completa?",
+        "answer": "Siempre, y en patrimonio con más razón. Se calibra en un área poco visible, se documenta el resultado y se aprueba con el responsable del proyecto antes de continuar. Ninguna pieza histórica se interviene completa sin esa prueba aprobada."
+      }
+    ],
+    "related": [
+      "remocion-de-grafiti",
+      "remocion-de-hollin",
+      "remocion-de-pintura-y-recubrimientos"
+    ]
+  }
+}

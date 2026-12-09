@@ -59,6 +59,30 @@ export const serviceSchema = z.object({
 });
 export const servicesSchema = z.array(serviceSchema);
 
+/**
+ * Long-form content for a service's own landing page, keyed by the service slug.
+ * Kept out of services.json so the summary data that feeds cards and schema stays
+ * small and readable — this is page copy, not service metadata.
+ */
+export const servicePageSchema = z.object({
+  metaTitle: z.string(),
+  metaDescription: z.string(),
+  lede: z.string(),
+  problem: z.array(z.string()).min(1),
+  method: z.array(z.string()).min(1),
+  applications: z.array(z.string()).min(1),
+  substrates: z.array(z.string()).min(1),
+  comparison: z.object({
+    traditional: z.string(),
+    rows: z
+      .array(z.object({ aspect: z.string(), laser: z.string(), traditional: z.string() }))
+      .min(1),
+  }),
+  faqs: z.array(z.object({ question: z.string(), answer: z.string() })).min(1),
+  related: z.array(z.string()),
+});
+export const servicePagesSchema = z.record(z.string(), servicePageSchema);
+
 export const faqSchema = z.object({
   id: z.string(),
   category: z.enum(["general", "servicios", "franquicias"]),

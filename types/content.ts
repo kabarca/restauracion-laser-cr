@@ -48,6 +48,23 @@ export interface Service {
   beforeAfterImages?: { before: string; after: string };
 }
 
+export interface ServicePage {
+  metaTitle: string;
+  metaDescription: string;
+  lede: string;
+  problem: string[];
+  method: string[];
+  applications: string[];
+  substrates: string[];
+  comparison: {
+    traditional: string;
+    rows: { aspect: string; laser: string; traditional: string }[];
+  };
+  faqs: { question: string; answer: string }[];
+  /** Sibling service slugs surfaced at the foot of the page. */
+  related: string[];
+}
+
 export type FaqCategory = "general" | "servicios" | "franquicias";
 
 export interface Faq {

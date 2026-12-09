@@ -95,9 +95,33 @@ export function servicesItemListSchema(services: Service[]) {
         "@type": "Service",
         name: service.name,
         description: service.shortDescription,
-        url: `${SITE_URL}/servicios#${service.slug}`,
+        url: `${SITE_URL}/servicios/${service.slug}`,
       },
     })),
+  };
+}
+
+/**
+ * A single service's own page. `provider` points at the site-wide business entry
+ * emitted from the layout, so Google ties every service back to one organisation
+ * rather than nine unrelated ones.
+ */
+export function serviceSchema(service: Service, description: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${SITE_URL}/servicios/${service.slug}#service`,
+    name: service.name,
+    description,
+    serviceType: service.name,
+    url: `${SITE_URL}/servicios/${service.slug}`,
+    provider: { "@id": `${SITE_URL}/#business` },
+    areaServed: { "@type": "Country", name: "Costa Rica" },
+    availableChannel: {
+      "@type": "ServiceChannel",
+      serviceUrl: `${SITE_URL}/form/servicio`,
+      servicePhone: WHATSAPP_NUMBER,
+    },
   };
 }
 
