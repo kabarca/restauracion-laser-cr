@@ -167,6 +167,40 @@ export default async function ServicioPage({ params }: { params: Promise<Params>
         </Container>
       </section>
 
+      {/* Deep-dive on one high-value application, when the service has one */}
+      {page.spotlight && (
+        <section className="border-y border-accent/20 bg-accent/5 py-20">
+          <Container className="grid gap-12 lg:grid-cols-[1.25fr_1fr]">
+            <div className="flex flex-col gap-4">
+              <span className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
+                {page.spotlight.eyebrow}
+              </span>
+              <h2 className="font-display text-2xl font-bold sm:text-3xl">{page.spotlight.title}</h2>
+              {page.spotlight.paragraphs.map((paragraph) => (
+                <p key={paragraph.slice(0, 40)} className="text-text/75">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+            <div className="flex flex-col gap-5">
+              <ul className="flex flex-col gap-3">
+                {page.spotlight.bullets.map((item) => (
+                  <li key={item} className="flex items-start gap-3 text-text/80">
+                    <Check className="mt-1 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              {page.spotlight.note && (
+                <p className="rounded-brand border border-text/10 bg-bg p-4 text-sm text-text/70">
+                  {page.spotlight.note}
+                </p>
+              )}
+            </div>
+          </Container>
+        </section>
+      )}
+
       {/* Comparison against the traditional method for THIS service */}
       <section className="bg-secondary/5 py-20">
         <Container className="flex flex-col gap-8">

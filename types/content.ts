@@ -61,6 +61,14 @@ export interface ServicePage {
     rows: { aspect: string; laser: string; traditional: string }[];
   };
   faqs: { question: string; answer: string }[];
+  /** Optional deep-dive on one high-value application of this service. */
+  spotlight?: {
+    eyebrow: string;
+    title: string;
+    paragraphs: string[];
+    bullets: string[];
+    note?: string;
+  };
   /** Sibling service slugs surfaced at the foot of the page. */
   related: string[];
 }

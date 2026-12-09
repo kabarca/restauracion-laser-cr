@@ -63,13 +63,36 @@
       {
         "question": "¿Pueden trabajar sin desmontar la estructura?",
         "answer": "En la mayoría de casos sí. Llevamos el equipo al sitio y trabajamos sobre la pieza montada, que es justamente la ventaja frente al sandblasting en planta activa o en una casa habitada."
+      },
+      {
+        "question": "¿Pueden quitar óxido de la carrocería sin deformar la lámina?",
+        "answer": "Sí, y es la razón principal por la que llega trabajo automotriz: el láser no golpea la superficie ni la calienta de forma sostenida, así que la lámina delgada no se ondula como ocurre con el sandblasting. Tampoco queda arena atrapada en largueros y costuras, que es lo que genera corrosión nueva desde adentro meses después."
       }
     ],
     "related": [
       "remocion-de-pintura-y-recubrimientos",
       "remocion-de-grasa-y-aceite",
       "restauracion-patrimonial"
-    ]
+    ],
+    "spotlight": {
+      "eyebrow": "Línea automotriz",
+      "title": "Óxido en carrocería, chasis y piezas de vehículo",
+      "paragraphs": [
+        "La lámina de una carrocería tiene menos de un milímetro de espesor, y ahí es donde el sandblasting deja de ser una opción. El impacto del abrasivo y el calor que genera deforman el panel: aparecen ondulaciones que después hay que resolver con masilla, justo lo que una restauración seria intenta evitar.",
+        "El segundo problema del abrasivo es lo que deja atrás. La arena se mete en largueros, costuras, cavidades y secciones cerradas, y de ahí no sale: suena al andar y, peor, retiene humedad y arranca corrosión nueva desde adentro meses después de que el carro salió pintado.",
+        "El láser no toca la pieza y no deja medio abrasivo. Remueve el óxido de la lámina sin deformarla, llega a la costura y al borde doblado sin enmascarar, y permite trabajar un punto de corrosión sin levantar la pintura sana de todo el panel. En un vehículo clásico, donde el panel original no se consigue, esa diferencia decide si la pieza se restaura o se reemplaza."
+      ],
+      "bullets": [
+        "Carrocería y paneles con óxido superficial o perforante incipiente",
+        "Chasis, largueros y secciones cerradas donde el abrasivo queda atrapado",
+        "Suspensión, soportes, ejes y herrajes con corrosión de camino",
+        "Vehículos clásicos y de colección con lámina original irreemplazable",
+        "Corrosión salina en vehículos de zona costera de Guanacaste y Puntarenas",
+        "Preparación de superficie antes de fondo y pintura, sin residuo incrustado",
+        "Remoción puntual de óxido sin decapar el panel completo"
+      ],
+      "note": "Trabajamos tanto con talleres de enderezado y pintura como con dueños de vehículos en restauración. Si el óxido ya perforó la lámina, lo decimos: el láser limpia la corrosión, pero el metal perdido se repone con lámina, no con limpieza."
+    }
   },
   "remocion-de-pintura-y-recubrimientos": {
     "metaTitle": "Decapado láser: remoción de pintura y recubrimientos",

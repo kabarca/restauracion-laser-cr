@@ -10,7 +10,9 @@
       "limpieza de metal",
       "corrosión",
       "restauración de metal",
-      "óxido industrial"
+      "óxido industrial",
+      "óxido en carrocería",
+      "restauración automotriz"
     ],
     "beforeAfterPlaceholderId": "service-oxido-before-after",
     "beforeAfterImages": {

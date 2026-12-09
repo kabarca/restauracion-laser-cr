@@ -79,6 +79,20 @@ export const servicePageSchema = z.object({
       .min(1),
   }),
   faqs: z.array(z.object({ question: z.string(), answer: z.string() })).min(1),
+  /**
+   * Optional deep-dive on one high-value application of this service — a business
+   * line worth its own pitch without being a separate service. Generic on purpose
+   * so any service can gain one.
+   */
+  spotlight: z
+    .object({
+      eyebrow: z.string(),
+      title: z.string(),
+      paragraphs: z.array(z.string()).min(1),
+      bullets: z.array(z.string()).min(1),
+      note: z.string().optional(),
+    })
+    .optional(),
   related: z.array(z.string()),
 });
 export const servicePagesSchema = z.record(z.string(), servicePageSchema);
