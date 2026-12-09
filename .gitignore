@@ -58,3 +58,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Internal business brief — local context for LLM prompts, not site content.
+# docs/image-prompts.md stays tracked; only this one is local.
+docs/brief-negocio.md
