@@ -10,6 +10,8 @@ import { cn } from "@/lib/utils";
 import { buildWhatsAppLink } from "@/lib/site-config";
 import { scrollElementIntoView } from "@/lib/smooth-scroll";
 import {
+  WORK_LOCATIONS,
+  PROVINCES,
   MATERIAL_TYPES,
   SURFACE_CONDITIONS,
   COATINGS,
@@ -63,8 +65,10 @@ export function ServiceEvaluationForm() {
   // Text fields are controlled so a step can be validated before advancing; the
   // optional "otro" inputs stay uncontrolled since nothing gates on them.
   const [name, setName] = useState("");
-  const [location, setLocation] = useState("");
   const [dimensions, setDimensions] = useState("");
+
+  const [workLocation, setWorkLocation] = useState("");
+  const [locationProvince, setLocationProvince] = useState("");
 
   const [materialType, setMaterialType] = useState("");
   const [surfaceCondition, setSurfaceCondition] = useState("");
@@ -98,7 +102,9 @@ export function ServiceEvaluationForm() {
     switch (target) {
       case 1:
         if (name.trim().length < 2) return "Ingresá tu nombre completo o el de tu empresa.";
-        if (location.trim().length < 3) return "Contanos dónde se realizaría el trabajo.";
+        if (!workLocation) return "Indicá dónde se realizaría el trabajo.";
+        // Province only matters when we have to travel there.
+        if (workLocation === "en-sitio" && !locationProvince) return "Seleccioná la provincia del trabajo.";
         return null;
       case 2:
         if (!materialType) return "Seleccioná el tipo de material o superficie.";
@@ -237,8 +243,9 @@ export function ServiceEvaluationForm() {
       setState("success");
       form.reset();
       setName("");
-      setLocation("");
       setDimensions("");
+      setWorkLocation("");
+      setLocationProvince("");
       setMaterialType("");
       setSurfaceCondition("");
       setCoatingToRemove([]);
@@ -301,20 +308,57 @@ export function ServiceEvaluationForm() {
             />
           </label>
 
+          <div className="flex flex-col gap-3">
+            <span className={fieldLabelClasses}>¿Dónde se realizaría el trabajo?</span>
+            <div className="flex flex-col gap-3">
+              {WORK_LOCATIONS.map((option) => (
+                <OptionCard
+                  key={option.value}
+                  type="radio"
+                  name="workLocation"
+                  value={option.value}
+                  label={option.label}
+                  checked={workLocation === option.value}
+                  onChange={(checked) => {
+                    if (!checked) return;
+                    setWorkLocation(option.value);
+                    // Province is only asked for on-site work; drop a stale answer.
+                    if (option.value !== "en-sitio") setLocationProvince("");
+                  }}
+                  required={on(1)}
+                />
+              ))}
+            </div>
+          </div>
+
+          {workLocation === "en-sitio" && (
+            <div className="flex flex-col gap-3">
+              <span className={fieldLabelClasses}>¿En qué provincia?</span>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {PROVINCES.map((option) => (
+                  <OptionCard
+                    key={option.value}
+                    type="radio"
+                    name="locationProvince"
+                    value={option.value}
+                    label={option.label}
+                    checked={locationProvince === option.value}
+                    onChange={(checked) => checked && setLocationProvince(option.value)}
+                  />
+                ))}
+              </div>
+            </div>
+          )}
+
           <label className={cn("flex flex-col gap-2", fieldLabelClasses)}>
-            Ubicación del trabajo
-            <span className="text-xs font-normal text-text/50">
-              ¿Se realiza en tus instalaciones o debemos trasladar el equipo?
+            {/* One row: the parent label is a flex column, so these would otherwise stack. */}
+            <span className="flex items-baseline gap-1.5">
+              Cantón o zona <span className="font-normal text-text/50">(opcional)</span>
             </span>
-            <textarea
-              name="location"
-              value={location}
-              onChange={(e) => setLocation(e.target.value)}
-              required={on(1)}
-              minLength={3}
-              rows={2}
-              className={textInputClasses}
-            />
+            <span className="text-xs font-normal text-text/50">
+              Ayuda a estimar el traslado — ejemplo: Escazú, Coyol, Tamarindo.
+            </span>
+            <input name="locationDetail" type="text" className={textInputClasses} />
           </label>
         </fieldset>
 

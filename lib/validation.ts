@@ -171,7 +171,13 @@ export const contractAcceptanceSchema = z.object({
 /** Field shape for the /form/servicio project-evaluation form (app/api/service-evaluation). */
 export const serviceEvaluationSchema = z.object({
   name: z.string().min(2, "Ingresá tu nombre completo o el de tu empresa"),
-  location: z.string().min(3, "Contanos dónde se realizaría el trabajo"),
+  workLocation: z.string().min(1, "Indicá dónde se realizaría el trabajo"),
+  /**
+   * Only meaningful when the work is on site, so it is optional here and gated in
+   * the form — same pattern as paintAge.
+   */
+  locationProvince: z.string().optional().or(z.literal("")),
+  locationDetail: z.string().optional().or(z.literal("")),
   materialType: z.string().min(1, "Seleccioná el tipo de material"),
   materialTypeOther: z.string().optional().or(z.literal("")),
   surfaceCondition: z.string().min(1, "Seleccioná el estado de la superficie"),

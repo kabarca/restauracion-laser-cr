@@ -6,6 +6,8 @@ import {
   SURFACE_CONDITIONS,
   COATINGS,
   PAINT_AGES,
+  WORK_LOCATIONS,
+  PROVINCES,
   COATING_THICKNESS,
   HAS_DETAILS_OPTIONS,
   ELECTRICAL_ACCESS_OPTIONS,
@@ -26,7 +28,9 @@ export async function POST(request: Request) {
 
   const raw = {
     name: formData.get("name"),
-    location: formData.get("location"),
+    workLocation: formData.get("workLocation"),
+    locationProvince: formData.get("locationProvince") ?? undefined,
+    locationDetail: formData.get("locationDetail") ?? undefined,
     materialType: formData.get("materialType"),
     materialTypeOther: formData.get("materialTypeOther") ?? undefined,
     surfaceCondition: formData.get("surfaceCondition"),
@@ -86,8 +90,12 @@ export async function POST(request: Request) {
     return labelFor(COATINGS, value);
   });
 
+  const locationParts = [labelFor(WORK_LOCATIONS, data.workLocation)];
+  if (data.locationProvince) locationParts.push(labelFor(PROVINCES, data.locationProvince));
+  if (data.locationDetail) locationParts.push(data.locationDetail);
+
   const emailText = `Nombre / Empresa: ${data.name}
-Ubicación del trabajo: ${data.location}
+Ubicación del trabajo: ${locationParts.join(" — ")}
 
 Material a restaurar: ${materialLabel}
 Estado de la superficie: ${labelFor(SURFACE_CONDITIONS, data.surfaceCondition)}
