@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion } from "motion/react";
 import { Upload, X } from "lucide-react";
 import { OptionCard } from "@/components/ui/OptionCard";
@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/Badge";
 import { EASE_OUT_EXPO } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 import { buildWhatsAppLink } from "@/lib/site-config";
+import { scrollElementIntoView } from "@/lib/smooth-scroll";
 import {
   MATERIAL_TYPES,
   SURFACE_CONDITIONS,
@@ -60,6 +61,14 @@ export function ServiceEvaluationForm() {
   const [files, setFiles] = useState<File[]>([]);
   const [fileError, setFileError] = useState("");
   const [isDragging, setIsDragging] = useState(false);
+
+  const successRef = useRef<HTMLDivElement>(null);
+
+  // The confirmation is far shorter than the form it replaces, so the reader is left
+  // parked below the footer looking at nothing unless we bring them back up to it.
+  useEffect(() => {
+    if (state === "success" && successRef.current) scrollElementIntoView(successRef.current);
+  }, [state]);
 
   function toggleCoating(value: string, checked: boolean) {
     setCoatingToRemove((prev) => (checked ? [...prev, value] : prev.filter((v) => v !== value)));
@@ -161,6 +170,7 @@ export function ServiceEvaluationForm() {
   if (state === "success") {
     return (
       <motion.div
+        ref={successRef}
         initial={{ opacity: 0, scale: 0.96 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.4, ease: EASE_OUT_EXPO }}

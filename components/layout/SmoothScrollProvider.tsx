@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import Lenis from "lenis";
+import { setLenisInstance } from "@/lib/smooth-scroll";
 
 /** Buttery momentum scroll (Awwwards-tier feel) — mounted once at the root layout. */
 export function SmoothScrollProvider({ children }: { children: React.ReactNode }) {
@@ -13,6 +14,8 @@ export function SmoothScrollProvider({ children }: { children: React.ReactNode }
       easing: (t) => 1 - Math.pow(1 - t, 3),
     });
 
+    setLenisInstance(lenis);
+
     let rafId: number;
     function raf(time: number) {
       lenis.raf(time);
@@ -22,6 +25,7 @@ export function SmoothScrollProvider({ children }: { children: React.ReactNode }
 
     return () => {
       cancelAnimationFrame(rafId);
+      setLenisInstance(null);
       lenis.destroy();
     };
   }, []);
