@@ -44,6 +44,8 @@ export interface Service {
   icon: string;
   keywords: string[];
   beforeAfterPlaceholderId: string;
+  /** Real before/after photography. Absent until the pair has been produced. */
+  beforeAfterImages?: { before: string; after: string };
 }
 
 export type FaqCategory = "general" | "servicios" | "franquicias";

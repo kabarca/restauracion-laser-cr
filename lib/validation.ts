@@ -48,6 +48,14 @@ export const serviceSchema = z.object({
   icon: z.string(),
   keywords: z.array(z.string()),
   beforeAfterPlaceholderId: z.string(),
+  /**
+   * Real before/after photography, once it exists. While absent the slider falls
+   * back to the styled placeholder, so a service can gain images independently of
+   * the others — set both halves or neither, never one.
+   */
+  beforeAfterImages: z
+    .object({ before: z.string(), after: z.string() })
+    .optional(),
 });
 export const servicesSchema = z.array(serviceSchema);
 

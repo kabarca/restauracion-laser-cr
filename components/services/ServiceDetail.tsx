@@ -3,7 +3,7 @@ import { ServiceIcon } from "@/components/icons/ServiceIcon";
 import { Badge } from "@/components/ui/Badge";
 import type { Service } from "@/types/content";
 
-export function ServiceDetail({ service }: { service: Service }) {
+export function ServiceDetail({ service, priority = false }: { service: Service; priority?: boolean }) {
   return (
     <article
       id={service.slug}
@@ -12,7 +12,9 @@ export function ServiceDetail({ service }: { service: Service }) {
       <BeforeAfterSlider
         placeholderId={service.beforeAfterPlaceholderId}
         alt={`${service.name} — antes y después`}
+        images={service.beforeAfterImages}
         hoverScrub
+        priority={priority}
       />
       <div className="flex flex-col gap-4">
         <div className="flex items-center gap-3">

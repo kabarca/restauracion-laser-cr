@@ -42,7 +42,7 @@ export default function ServiciosPage() {
           <div className="grid gap-8 lg:grid-cols-2">
             {services.map((service, i) => (
               <ScrollReveal key={service.slug} variant={i % 2 === 0 ? "slide-right" : "slide-left"} delay={(i % 2) * 0.1}>
-                <ServiceDetail service={service} />
+                <ServiceDetail service={service} priority={i === 0} />
               </ScrollReveal>
             ))}
           </div>
