@@ -13,7 +13,7 @@ export function HowItWorks() {
   return (
     <section className="py-24">
       <Container className="flex flex-col gap-14">
-        <SectionHeading eyebrow="Cómo funciona" title="De WhatsApp a superficie restaurada" align="center" />
+        <SectionHeading eyebrow="Cómo funciona" title="De una cotización a una superficie restaurada" align="center" />
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {STEPS.map((step, i) => (
             <ScrollReveal key={step.title} variant="fade-up" delay={i * 0.1}>
