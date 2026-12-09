@@ -67,6 +67,46 @@
       {
         "question": "¿Pueden quitar óxido de la carrocería sin deformar la lámina?",
         "answer": "Sí, y es la razón principal por la que llega trabajo automotriz: el láser no golpea la superficie ni la calienta de forma sostenida, así que la lámina delgada no se ondula como ocurre con el sandblasting. Tampoco queda arena atrapada en largueros y costuras, que es lo que genera corrosión nueva desde adentro meses después."
+      },
+      {
+        "question": "¿La limpieza láser daña o adelgaza el metal base?",
+        "answer": "No. El láser pulsado actúa mediante ablación selectiva: la energía es absorbida por la capa de óxido y reflejada por el metal sano, manteniendo la zona afectada por el calor por debajo de las 5 micras, frente a más de 50 micras de desgaste habituales en el sandblasting. Esto preserva el espesor y las tolerancias de la pieza."
+      },
+      {
+        "question": "¿Puede eliminar óxido grueso y escamado o solo oxidación superficial?",
+        "answer": "Puede remover tanto oxidación ligera como costras gruesas de corrosión. En capas profundas aplicamos múltiples pasadas calibradas que fracturan y vaporizan el óxido por etapas hasta dejar el metal limpio."
+      },
+      {
+        "question": "¿El calor del láser puede deformar láminas delgadas, como en autos clásicos o piezas delicadas?",
+        "answer": "El riesgo de deformación térmica es mínimo. Al utilizar pulsos ultracortos de nanosegundos en lugar de calor continuo, la energía se concentra en el contaminante sin transferir temperatura excesiva a la chapa."
+      },
+      {
+        "question": "¿El láser alcanza ranuras y zonas picadas por la corrosión?",
+        "answer": "Sí. Al ser un proceso sin contacto basado en un haz de luz, penetra en ranuras, roscas, cordones de soldadura y porosidades donde los cepillos de alambre o el chorro de arena no llegan de manera uniforme."
+      },
+      {
+        "question": "¿Cuánto tiempo pasa antes de que deba aplicar base o recubrimiento protector?",
+        "answer": "En climas húmedos como el de Costa Rica, el metal recién expuesto puede iniciar oxidación superficial rápida —flash rust— si queda sin protección. Recomendamos aplicar el primer, aceite protector o recubrimiento idealmente el mismo día, justo después de finalizar la limpieza."
+      },
+      {
+        "question": "¿Este proceso genera arena, polvo en suspensión o residuos químicos?",
+        "answer": "No utiliza abrasivos, agua ni solventes químicos, por lo que no produce residuos secundarios que barrer o desechar. Las micropartículas vaporizadas se capturan en el momento mediante un sistema de extracción y filtración localizada."
+      },
+      {
+        "question": "¿Qué potencia de equipo se usa para este trabajo?",
+        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. Para óxido se usa un pulso que la capa de corrosión absorbe y el metal sano refleja."
+      },
+      {
+        "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
+        "answer": "La ficha técnica del equipo da una eficiencia de limpieza de 0.08 a 8 m² por minuto. Ese rango es de cien veces a propósito: la velocidad real la define el contaminante, no la máquina. Una oxidación superficial sobre lámina lisa avanza cerca del extremo rápido del rango; una costra gruesa y escamada sobre estructura pesada necesita varias pasadas y se va al extremo lento. Por eso no damos un número por metro cuadrado antes de ver el trabajo: preferimos medirlo en la evaluación y darte un estimado que se sostenga."
+      },
+      {
+        "question": "¿Cómo se calcula el costo del proyecto?",
+        "answer": "El costo sale del tiempo de equipo y operador que toma el trabajo, y ese tiempo depende de cuatro cosas: el área a tratar, el espesor y la dureza de la capa de óxido, el acceso a la superficie (una reja calada toma más que un panel plano de la misma medida) y si trabajamos en sitio o en taller. Con fotos y medidas aproximadas damos un estimado; si el proyecto es grande o el material es dudoso, hacemos visita técnica y prueba antes de cerrar número."
+      },
+      {
+        "question": "¿Cómo sé que va a funcionar en mi material?",
+        "answer": "Haciendo una prueba, no prometiéndolo. Antes de cotizar un trabajo completo calibramos en un área pequeña y poco visible: esa prueba nos dice si el láser es el método adecuado, con qué parámetros y a qué ritmo avanza. Si la prueba muestra que el láser no es lo indicado para tu caso, te lo decimos — es preferible a dañar la superficie de un cliente."
       }
     ],
     "related": [
@@ -158,6 +198,46 @@
       {
         "question": "¿Qué pasa con la pintura con plomo?",
         "answer": "El láser no la dispersa como sí lo hace el lijado o el abrasivo: el material se captura en el sistema de extracción en lugar de quedar suspendido en el aire. Aun así, lo tratamos como residuo especial y coordinamos su disposición con el cliente antes de empezar."
+      },
+      {
+        "question": "¿Se puede decapar pintura sin dañar el sustrato debajo?",
+        "answer": "Sí. Calibramos la potencia, frecuencia y ancho de pulso según el material base para vaporizar el recubrimiento capa por capa sin erosionar ni rayar la superficie original."
+      },
+      {
+        "question": "¿Logra remover varias capas de pintura vieja, primer o pintura electrostática?",
+        "answer": "Sí. Mediante pasadas sucesivas controladas podemos retirar múltiples capas acumuladas, esmaltes industriales, epóxicos y recubrimientos en polvo. En recubrimientos muy gruesos realizamos una prueba previa para estimar el rendimiento exacto."
+      },
+      {
+        "question": "¿Es seguro para remover pintura antigua con contenido de plomo?",
+        "answer": "Sí, siempre bajo protocolos controlados. Al no lijar ni raspar mecánicamente, evitamos dispersar polvo de plomo en el ambiente; utilizamos extracción de humos con filtración de alta eficiencia para capturar los vapores y partículas en el punto de trabajo."
+      },
+      {
+        "question": "¿Qué ventajas tiene frente a los removedores químicos o el sandblasting?",
+        "answer": "Elimina el uso de solventes tóxicos, olores fuertes, tiempos de espera y riesgos de filtración. A diferencia del sandblasting, no deja la superficie picada ni requiere contener y recoger grandes volúmenes de arena."
+      },
+      {
+        "question": "¿Puede limpiar pintura en molduras, detalles arquitectónicos o piezas intrincadas?",
+        "answer": "Sí. Como no existe fricción ni impacto físico, el láser respeta bordes afilados, tallados y relieves que las lijadoras o los abrasivos suelen redondear o desgastar."
+      },
+      {
+        "question": "¿La superficie queda lista para volver a pintar de inmediato?",
+        "answer": "Sí. El proceso es completamente seco y no deja residuos grasosos ni químicos que deban lavarse o neutralizarse antes de aplicar la nueva base o pintura."
+      },
+      {
+        "question": "¿Qué potencia de equipo se usa para este trabajo?",
+        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En recubrimientos el parámetro se ajusta al color y la composición de la capa, que es lo que define cuánta energía absorbe."
+      },
+      {
+        "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
+        "answer": "La ficha técnica del equipo da una eficiencia de limpieza de 0.08 a 8 m² por minuto. Ese rango es de cien veces a propósito: la velocidad real la define el contaminante, no la máquina. Una mano de pintura envejecida sale rápido; un epóxico industrial o una pintura en polvo de varias capas baja bastante el rendimiento porque hay que ir capa por capa. Por eso no damos un número por metro cuadrado antes de ver el trabajo: preferimos medirlo en la evaluación y darte un estimado que se sostenga."
+      },
+      {
+        "question": "¿Cómo se calcula el costo del proyecto?",
+        "answer": "El costo sale del tiempo de equipo y operador que toma el trabajo, y ese tiempo depende de cuatro cosas: el área a tratar, el espesor y la dureza de el recubrimiento, el acceso a la superficie (una reja calada toma más que un panel plano de la misma medida) y si trabajamos en sitio o en taller. Con fotos y medidas aproximadas damos un estimado; si el proyecto es grande o el material es dudoso, hacemos visita técnica y prueba antes de cerrar número."
+      },
+      {
+        "question": "¿Cómo sé que va a funcionar en mi material?",
+        "answer": "Haciendo una prueba, no prometiéndolo. Antes de cotizar un trabajo completo calibramos en un área pequeña y poco visible: esa prueba nos dice si el láser es el método adecuado, con qué parámetros y a qué ritmo avanza. Si la prueba muestra que el láser no es lo indicado para tu caso, te lo decimos — es preferible a dañar la superficie de un cliente."
       }
     ],
     "related": [
@@ -230,6 +310,46 @@
       {
         "question": "¿Pueden aplicar algo para que no vuelva a pasar?",
         "answer": "Nosotros hacemos la limpieza; la protección antigrafiti es un tratamiento aparte que se aplica sobre la superficie ya limpia. Si te interesa, lo conversamos en la visita técnica para que quede coordinado en una sola intervención."
+      },
+      {
+        "question": "¿La limpieza láser deja sombras o desgasta el ladrillo, la piedra o el concreto?",
+        "answer": "No. A diferencia del lavado a alta presión o el chorro de arena, que suelen erosionar los poros de la mampostería o dejar marcas permanentes, el láser vaporiza los pigmentos del grafiti sin desgastar la textura mineral del muro."
+      },
+      {
+        "question": "¿De qué tipos de superficies pueden retirar grafiti?",
+        "answer": "Trabajamos sobre concreto, piedra natural, piedra volcánica, metal, fachadas comerciales y monumentos. Antes de intervenir evaluamos la superficie para ajustar los parámetros adecuados."
+      },
+      {
+        "question": "¿Elimina pintura en aerosol, marcador permanente y varias capas superpuestas?",
+        "answer": "Sí. La energía pulsada rompe los enlaces de distintas tintas, lacas y aerosoles, permitiendo retirar tanto pintas recientes como capas acumuladas con el tiempo."
+      },
+      {
+        "question": "¿Es necesario cerrar toda la calle o bloquear áreas amplias durante el trabajo?",
+        "answer": "No. Nuestro equipo es móvil y compacto, y delimitamos únicamente el perímetro inmediato de trabajo con cortinas de seguridad láser para operar con mínima interrupción en zonas comerciales o de alto tránsito."
+      },
+      {
+        "question": "¿Es seguro para jardines cercanos, ventanas y peatones?",
+        "answer": "Al no emplear químicos ni agua a presión, no contamina plantas, suelos ni desagües. Durante la operación implementamos barreras visuales y equipo de protección certificado Clase IV para resguardar el entorno y a los transeúntes."
+      },
+      {
+        "question": "¿Tendré que volver a pintar después de retirar el grafiti?",
+        "answer": "En muros de concreto arquitectónico, piedra o ladrillo visto, generalmente no es necesario repintar, ya que se recupera el acabado original del material. Si el grafiti estaba sobre una pared ya pintada, podemos retirar el aerosol o preparar el área puntual para retocar."
+      },
+      {
+        "question": "¿Qué potencia de equipo se usa para este trabajo?",
+        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En fachada el ajuste se hace por material: piedra, concreto y ladrillo se trabajan con parámetros distintos aunque estén en el mismo muro."
+      },
+      {
+        "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
+        "answer": "La ficha técnica del equipo da una eficiencia de limpieza de 0.08 a 8 m² por minuto. Ese rango es de cien veces a propósito: la velocidad real la define el contaminante, no la máquina. Un aerosol reciente sobre piedra densa sale rápido; un rayado antiguo sobre material poroso, o uno que ya fue atacado con químico, necesita más pasadas y avanza más lento. Por eso no damos un número por metro cuadrado antes de ver el trabajo: preferimos medirlo en la evaluación y darte un estimado que se sostenga."
+      },
+      {
+        "question": "¿Cómo se calcula el costo del proyecto?",
+        "answer": "El costo sale del tiempo de equipo y operador que toma el trabajo, y ese tiempo depende de cuatro cosas: el área a tratar, el espesor y la dureza de la pintura y su penetración en el poro, el acceso a la superficie (una reja calada toma más que un panel plano de la misma medida) y si trabajamos en sitio o en taller. Con fotos y medidas aproximadas damos un estimado; si el proyecto es grande o el material es dudoso, hacemos visita técnica y prueba antes de cerrar número."
+      },
+      {
+        "question": "¿Cómo sé que va a funcionar en mi material?",
+        "answer": "Haciendo una prueba, no prometiéndolo. Antes de cotizar un trabajo completo calibramos en un área pequeña y poco visible: esa prueba nos dice si el láser es el método adecuado, con qué parámetros y a qué ritmo avanza. Si la prueba muestra que el láser no es lo indicado para tu caso, te lo decimos — es preferible a dañar la superficie de un cliente."
       }
     ],
     "related": [
@@ -302,6 +422,42 @@
       {
         "question": "¿Resuelve el problema de humedad del muro?",
         "answer": "No, y es importante decirlo: si el moho vuelve rápido suele haber una causa de fondo —filtración, canoa rota, falta de ventilación— que la limpieza no corrige. Lo señalamos cuando lo detectamos, para que no pagues una limpieza que se va a perder."
+      },
+      {
+        "question": "¿El láser realmente elimina el moho de raíz o solo limpia la mancha superficial?",
+        "answer": "La energía térmica localizada del pulso láser vaporiza tanto la mancha visible como las esporas y el biofilm alojados en los microporos de la superficie, retrasando considerablemente su reaparición frente a una limpieza superficial."
+      },
+      {
+        "question": "¿Por qué es mejor que la hidrolavadora para moho en piedra, concreto o juntas de piso?",
+        "answer": "El agua a alta presión erosiona los poros de la piedra, desgasta la fragua de las juntas e inyecta humedad profunda que favorece que el moho vuelva a crecer rápidamente. La limpieza láser es un proceso completamente seco y sin abrasión mecánica."
+      },
+      {
+        "question": "¿Funciona contra el moho negro en terrazas, adoquines y piedra volcánica?",
+        "answer": "Sí. Es especialmente eficaz en superficies exteriores expuestas a la humedad tropical de Costa Rica, devolviendo el tono natural a adoquines, muros, piedra coralina o volcánica y juntas de cerámica."
+      },
+      {
+        "question": "¿Utilizan cloro, fungicidas o químicos agresivos?",
+        "answer": "Ninguno. El proceso funciona exclusivamente con luz láser, lo que lo hace ideal para hoteles, residencias con niños o mascotas, áreas cercanas a piscinas y jardines donde se busca evitar escurrimientos químicos."
+      },
+      {
+        "question": "¿Se puede limpiar moho en interiores delicados sin hacer reguero?",
+        "answer": "Sí. Al no usar agua ni generar lodo, y al contar con extracción localizada de partículas, podemos trabajar en muros interiores, vigas o detalles arquitectónicos sin manchar pisos ni mobiliario cercano."
+      },
+      {
+        "question": "¿Qué potencia de equipo se usa para este trabajo?",
+        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En material poroso el parámetro se calibra para eliminar la materia orgánica sin abrir el poro del sustrato."
+      },
+      {
+        "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
+        "answer": "La ficha técnica del equipo da una eficiencia de limpieza de 0.08 a 8 m² por minuto. Ese rango es de cien veces a propósito: la velocidad real la define el contaminante, no la máquina. Una capa superficial de alga sobre concreto liso avanza rápido; un biofilm viejo y bien anclado en piedra porosa toma más tiempo porque hay que llegar a la capa de raíz. Por eso no damos un número por metro cuadrado antes de ver el trabajo: preferimos medirlo en la evaluación y darte un estimado que se sostenga."
+      },
+      {
+        "question": "¿Cómo se calcula el costo del proyecto?",
+        "answer": "El costo sale del tiempo de equipo y operador que toma el trabajo, y ese tiempo depende de cuatro cosas: el área a tratar, el espesor y la dureza de la colonización y qué tan metida está en el poro, el acceso a la superficie (una reja calada toma más que un panel plano de la misma medida) y si trabajamos en sitio o en taller. Con fotos y medidas aproximadas damos un estimado; si el proyecto es grande o el material es dudoso, hacemos visita técnica y prueba antes de cerrar número."
+      },
+      {
+        "question": "¿Cómo sé que va a funcionar en mi material?",
+        "answer": "Haciendo una prueba, no prometiéndolo. Antes de cotizar un trabajo completo calibramos en un área pequeña y poco visible: esa prueba nos dice si el láser es el método adecuado, con qué parámetros y a qué ritmo avanza. Si la prueba muestra que el láser no es lo indicado para tu caso, te lo decimos — es preferible a dañar la superficie de un cliente."
       }
     ],
     "related": [
@@ -374,6 +530,46 @@
       {
         "question": "¿Afecta la electrónica o los sensores del equipo?",
         "answer": "No trabajamos directamente sobre componentes electrónicos. En equipo con sensores o cableado cercano protegemos o retiramos esos elementos antes de empezar, y lo definimos en la visita técnica."
+      },
+      {
+        "question": "¿Pueden limpiar bloques de motor, culatas y piezas automotrices sin alterar sus tolerancias?",
+        "answer": "Sí. La limpieza láser no ejerce fuerza mecánica ni fricción sobre aluminio, acero o hierro fundido, lo que permite remover contaminantes sin alterar cotas críticas ni superficies de sellado."
+      },
+      {
+        "question": "¿Queda algún residuo abrasivo dentro de conductos o cavidades del motor?",
+        "answer": "No. A diferencia del sandblasting o las microesferas de vidrio, el láser no utiliza ningún medio sólido que pueda quedar atrapado en galerías de aceite, roscas o conductos internos y dañar el motor al encenderlo."
+      },
+      {
+        "question": "¿Elimina carbón adherido, grasa pesada y restos viejos de empaques?",
+        "answer": "Sí. Vaporiza depósitos de carbón cocido, aceites quemados, lodos industriales y residuos de juntas o adhesivos en piezas automotrices y componentes mecánicos."
+      },
+      {
+        "question": "¿Es obligatorio desarmar por completo la maquinaria o el vehículo antes de limpiar?",
+        "answer": "En muchos casos no es necesario. Gracias a la precisión milimétrica del haz y sus patrones de escaneo ajustables, podemos limpiar áreas específicas in situ sin desmontar toda la línea ni detener la operación por largos periodos."
+      },
+      {
+        "question": "¿Pueden realizar el servicio directamente en nuestro taller o planta industrial?",
+        "answer": "Sí. Contamos con unidades portátiles autónomas diseñadas para trasladarse directamente a talleres mecánicos, flotas o plantas de producción."
+      },
+      {
+        "question": "¿Qué ocurre con el humo generado al vaporizar la grasa y el aceite?",
+        "answer": "Utilizamos extractores de humos con filtración especializada junto al cabezal de trabajo para capturar los vapores y mantener limpio el aire del taller o planta."
+      },
+      {
+        "question": "¿Qué potencia de equipo se usa para este trabajo?",
+        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En maquinaria el ajuste busca volatilizar el depósito orgánico sin actuar sobre el metal de la pieza."
+      },
+      {
+        "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
+        "answer": "La ficha técnica del equipo da una eficiencia de limpieza de 0.08 a 8 m² por minuto. Ese rango es de cien veces a propósito: la velocidad real la define el contaminante, no la máquina. Una película de aceite fresco se va casi de inmediato; la grasa carbonizada por calor, que es el caso típico en planta, es mucho más lenta porque el depósito está endurecido. Por eso no damos un número por metro cuadrado antes de ver el trabajo: preferimos medirlo en la evaluación y darte un estimado que se sostenga."
+      },
+      {
+        "question": "¿Cómo se calcula el costo del proyecto?",
+        "answer": "El costo sale del tiempo de equipo y operador que toma el trabajo, y ese tiempo depende de cuatro cosas: el área a tratar, el espesor y la dureza de el depósito de grasa, el acceso a la superficie (una reja calada toma más que un panel plano de la misma medida) y si trabajamos en sitio o en taller. Con fotos y medidas aproximadas damos un estimado; si el proyecto es grande o el material es dudoso, hacemos visita técnica y prueba antes de cerrar número."
+      },
+      {
+        "question": "¿Cómo sé que va a funcionar en mi material?",
+        "answer": "Haciendo una prueba, no prometiéndolo. Antes de cotizar un trabajo completo calibramos en un área pequeña y poco visible: esa prueba nos dice si el láser es el método adecuado, con qué parámetros y a qué ritmo avanza. Si la prueba muestra que el láser no es lo indicado para tu caso, te lo decimos — es preferible a dañar la superficie de un cliente."
       }
     ],
     "related": [
@@ -445,6 +641,42 @@
       {
         "question": "¿Cuánto tiempo toma frente a una limpieza convencional?",
         "answer": "Varía con el tamaño del molde y la cantidad de depósito, pero el ahorro grande no está en la limpieza en sí: está en no desmontar, no trasladar y no esperar secado. Te damos el estimado después de ver el molde real."
+      },
+      {
+        "question": "¿La limpieza láser desgasta los bordes, grabados o el pulido de precisión del molde?",
+        "answer": "No. Al ser un proceso sin contacto físico ni abrasivos, limpia la cavidad sin redondear aristas, sin alterar texturas de grabado y sin comprometer las tolerancias micrométricas del acero o aluminio del molde."
+      },
+      {
+        "question": "¿Qué tipos de residuos elimina de los moldes?",
+        "answer": "Retira eficientemente residuos de polímeros quemados, agentes desmoldantes acumulados, sulfuros, caucho vulcanizado, resinas epóxicas y oxidación ligera."
+      },
+      {
+        "question": "¿Se pueden limpiar los moldes montados en la prensa sin desmontarlos por completo?",
+        "answer": "Sí. En muchas aplicaciones realizamos la limpieza directamente en línea mientras el molde permanece montado, eliminando los tiempos muertos de desmontaje, traslado y recalibración."
+      },
+      {
+        "question": "¿Cómo se compara con el hielo seco o la limpieza ultrasónica?",
+        "answer": "No requiere suministro constante de pellets de CO₂, no genera choque térmico brusco ni condensación de humedad dentro de los canales del molde, y permite intervenir zonas puntuales con mayor control."
+      },
+      {
+        "question": "¿Ayuda a extender la vida útil de los moldes?",
+        "answer": "Sí. Al eliminar la abrasión manual con cepillos, piedras o granallado, se reduce el desgaste prematuro del herramental y disminuyen los defectos de desmoldeo o rebabas en las piezas producidas."
+      },
+      {
+        "question": "¿Qué potencia de equipo se usa para este trabajo?",
+        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En molde se trabaja con parámetros conservadores: el objetivo es no tocar el acero de la cavidad, así que se prioriza control sobre velocidad."
+      },
+      {
+        "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
+        "answer": "La ficha técnica del equipo da una eficiencia de limpieza de 0.08 a 8 m² por minuto. Ese rango es de cien veces a propósito: la velocidad real la define el contaminante, no la máquina. Una cavidad con residuo ligero entre corridas se limpia rápido; un molde con polímero quemado y venteos tapados es un trabajo de detalle y avanza despacio por diseño. Por eso no damos un número por metro cuadrado antes de ver el trabajo: preferimos medirlo en la evaluación y darte un estimado que se sostenga."
+      },
+      {
+        "question": "¿Cómo se calcula el costo del proyecto?",
+        "answer": "El costo sale del tiempo de equipo y operador que toma el trabajo, y ese tiempo depende de cuatro cosas: el área a tratar, el espesor y la dureza de el residuo de polímero y desmoldante, el acceso a la superficie (una reja calada toma más que un panel plano de la misma medida) y si trabajamos en sitio o en taller. Con fotos y medidas aproximadas damos un estimado; si el proyecto es grande o el material es dudoso, hacemos visita técnica y prueba antes de cerrar número."
+      },
+      {
+        "question": "¿Cómo sé que va a funcionar en mi material?",
+        "answer": "Haciendo una prueba, no prometiéndolo. Antes de cotizar un trabajo completo calibramos en un área pequeña y poco visible: esa prueba nos dice si el láser es el método adecuado, con qué parámetros y a qué ritmo avanza. Si la prueba muestra que el láser no es lo indicado para tu caso, te lo decimos — es preferible a dañar la superficie de un cliente."
       }
     ],
     "related": [
@@ -517,6 +749,46 @@
       {
         "question": "¿Sirve para madera ya muy grisada o con hongo?",
         "answer": "El grisado superficial y el hongo en la fibra se remueven bien. Si la humedad ya pudrió la madera en profundidad, eso no se recupera con limpieza: lo evaluamos y te decimos qué parte se restaura y qué parte habría que reponer."
+      },
+      {
+        "question": "¿El láser quema, carboniza u oscurece la teca o las maderas finas?",
+        "answer": "No, cuando se calibra correctamente. Utilizamos láser pulsado con cabezal de escaneo de doble eje y pulsos cortos de nanosegundos que vaporizan el recubrimiento envejecido antes de que el calor penetre en la fibra natural de la madera."
+      },
+      {
+        "question": "¿Qué tipos de acabados y manchas se pueden remover de la madera?",
+        "answer": "Funciona muy bien con barnices envejecidos, tintes, pinturas, lacas catalizadas, poliuretanos a base de aceite, manchas de humedad, moho y oxidación solar en decks de teca, puertas, vigas y muebles."
+      },
+      {
+        "question": "¿Funciona sobre cualquier tipo de barniz o sellador transparente?",
+        "answer": "El láser necesita un pigmento o capa contaminante que absorba la luz. Es muy eficaz sobre madera teñida, pintada, oxidada o con barniz deteriorado, pero suele tener menor efectividad en selladores acrílicos o a base de agua completamente transparentes aplicados sobre madera virgen."
+      },
+      {
+        "question": "¿Deja marcas de lijado, surcos o líneas de barrido?",
+        "answer": "No. El escaneo bidimensional distribuye la energía de forma uniforme en patrones circulares o cruzados, respetando el relieve natural de la veta sin rebajar ni rayar la madera."
+      },
+      {
+        "question": "¿Es necesario lijar la pieza después de la limpieza láser?",
+        "answer": "En la mayoría de los casos la madera queda lista para recibir aceite de teca, lasur o sellador. Si se busca un acabado de ebanistería ultra liso al tacto, puede darse únicamente una pasada muy suave con lija fina antes de sellar."
+      },
+      {
+        "question": "¿Es seguro para muebles antiguos, puertas talladas y decks exteriores?",
+        "answer": "Sí. Al no haber presión ni fricción, es ideal para restaurar tallados complejos, molduras y mobiliario de alto valor donde el lijado manual sería lento o destruiría los detalles."
+      },
+      {
+        "question": "¿Qué potencia de equipo se usa para este trabajo?",
+        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. La madera es el material más sensible que tratamos, así que se usa menos energía por pulso y más pasadas, siempre con prueba previa."
+      },
+      {
+        "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
+        "answer": "La ficha técnica del equipo da una eficiencia de limpieza de 0.08 a 8 m² por minuto. Ese rango es de cien veces a propósito: la velocidad real la define el contaminante, no la máquina. Un barniz deteriorado sobre superficie plana avanza bien; una moldura tallada o una pieza con acabado grueso y en buen estado toma bastante más. Por eso no damos un número por metro cuadrado antes de ver el trabajo: preferimos medirlo en la evaluación y darte un estimado que se sostenga."
+      },
+      {
+        "question": "¿Cómo se calcula el costo del proyecto?",
+        "answer": "El costo sale del tiempo de equipo y operador que toma el trabajo, y ese tiempo depende de cuatro cosas: el área a tratar, el espesor y la dureza de el acabado y el grisado de la fibra, el acceso a la superficie (una reja calada toma más que un panel plano de la misma medida) y si trabajamos en sitio o en taller. Con fotos y medidas aproximadas damos un estimado; si el proyecto es grande o el material es dudoso, hacemos visita técnica y prueba antes de cerrar número."
+      },
+      {
+        "question": "¿Cómo sé que va a funcionar en mi material?",
+        "answer": "Haciendo una prueba, no prometiéndolo. Antes de cotizar un trabajo completo calibramos en un área pequeña y poco visible: esa prueba nos dice si el láser es el método adecuado, con qué parámetros y a qué ritmo avanza. Si la prueba muestra que el láser no es lo indicado para tu caso, te lo decimos — es preferible a dañar la superficie de un cliente."
       }
     ],
     "related": [
@@ -589,6 +861,42 @@
       {
         "question": "¿Trabajan con aseguradoras?",
         "answer": "Documentamos el estado antes y después y entregamos el detalle del trabajo, que es lo que normalmente piden para un reclamo. La relación con la aseguradora la maneja el cliente; nosotros aportamos el respaldo técnico."
+      },
+      {
+        "question": "¿El láser puede limpiar hollín tras un incendio sin dañar vigas de madera, ladrillo o concreto?",
+        "answer": "Sí. El láser vaporiza los depósitos de carbón y hollín adheridos a superficies estructurales y arquitectónicas sin desgastar la madera ni erosionar la mampostería."
+      },
+      {
+        "question": "¿Ayuda a reducir el olor a quemado después de un siniestro?",
+        "answer": "Sí. Al vaporizar las partículas de hollín incrustadas en los poros del material en lugar de sellarlas o empujarlas hacia adentro, contribuye significativamente a eliminar la fuente del olor a humo."
+      },
+      {
+        "question": "¿Por qué es preferible al lavado con agua o productos químicos en limpiezas posincendio?",
+        "answer": "El lavado húmedo suele convertir el hollín en una pasta negra que penetra en materiales porosos y agrega humedad a la estructura. El láser es completamente seco y evita daños secundarios por agua."
+      },
+      {
+        "question": "¿También funciona en chimeneas, hornos y equipos de combustión?",
+        "answer": "Sí. Remueve eficazmente acumulación de hollín y creosota ligera en piedra, ladrillo refractario y componentes metálicos de chimeneas, calderas o campanas industriales."
+      },
+      {
+        "question": "¿Cómo se controlan las partículas durante la limpieza en interiores?",
+        "answer": "Trabajamos con sistemas de extracción y filtración HEPA y carbón activado directamente en el punto de ablación para evitar que el hollín vuelva a dispersarse en el inmueble."
+      },
+      {
+        "question": "¿Qué potencia de equipo se usa para este trabajo?",
+        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En hollín el pulso se ajusta al sustrato debajo —madera, ladrillo o piedra— porque el carbón absorbe parecido en todos, pero el material no."
+      },
+      {
+        "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
+        "answer": "La ficha técnica del equipo da una eficiencia de limpieza de 0.08 a 8 m² por minuto. Ese rango es de cien veces a propósito: la velocidad real la define el contaminante, no la máquina. Un tizne reciente sobre superficie lisa sale rápido; un hollín de años sobre piedra porosa, o uno que ya fue lavado con agua y quedó fijado, es considerablemente más lento. Por eso no damos un número por metro cuadrado antes de ver el trabajo: preferimos medirlo en la evaluación y darte un estimado que se sostenga."
+      },
+      {
+        "question": "¿Cómo se calcula el costo del proyecto?",
+        "answer": "El costo sale del tiempo de equipo y operador que toma el trabajo, y ese tiempo depende de cuatro cosas: el área a tratar, el espesor y la dureza de el depósito de carbón, el acceso a la superficie (una reja calada toma más que un panel plano de la misma medida) y si trabajamos en sitio o en taller. Con fotos y medidas aproximadas damos un estimado; si el proyecto es grande o el material es dudoso, hacemos visita técnica y prueba antes de cerrar número."
+      },
+      {
+        "question": "¿Cómo sé que va a funcionar en mi material?",
+        "answer": "Haciendo una prueba, no prometiéndolo. Antes de cotizar un trabajo completo calibramos en un área pequeña y poco visible: esa prueba nos dice si el láser es el método adecuado, con qué parámetros y a qué ritmo avanza. Si la prueba muestra que el láser no es lo indicado para tu caso, te lo decimos — es preferible a dañar la superficie de un cliente."
       }
     ],
     "related": [
@@ -662,6 +970,42 @@
       {
         "question": "¿Hacen prueba antes de intervenir la pieza completa?",
         "answer": "Siempre, y en patrimonio con más razón. Se calibra en un área poco visible, se documenta el resultado y se aprueba con el responsable del proyecto antes de continuar. Ninguna pieza histórica se interviene completa sin esa prueba aprobada."
+      },
+      {
+        "question": "¿Por qué el láser es el estándar recomendado para monumentos, esculturas y edificios históricos?",
+        "answer": "Porque permite una limpieza selectiva sin contacto físico, eliminando costras negras de contaminación, oxidación nociva y depósitos biológicos sin desgastar la pátina noble ni el material histórico original."
+      },
+      {
+        "question": "¿En qué materiales patrimoniales se puede aplicar?",
+        "answer": "Se utiliza con éxito en piedra, mármol, bronce, hierro forjado, ladrillo antiguo, madera histórica y elementos ornamentales de fachadas."
+      },
+      {
+        "question": "¿Cómo garantizan que no se dañará una pieza única o frágil?",
+        "answer": "Antes de intervenir realizamos pruebas puntuales de calibración en zonas discretas para definir la fluencia exacta de energía necesaria para retirar únicamente el contaminante respetando el sustrato histórico."
+      },
+      {
+        "question": "¿Se puede controlar el nivel de limpieza para conservar la pátina histórica?",
+        "answer": "Sí. La precisión del láser pulsado permite detener el proceso en el nivel exacto deseado: retirar únicamente la suciedad atmosférica o corrosión activa sin dejar la pieza con apariencia artificialmente nueva si se busca conservar su carácter histórico."
+      },
+      {
+        "question": "¿El proceso cumple con criterios ambientales y de conservación?",
+        "answer": "Sí. No emplea ácidos, solventes ni abrasivos que puedan reaccionar químicamente con la piedra o el metal a largo plazo, y opera sin generar aguas residuales en sitios patrimoniales o museográficos."
+      },
+      {
+        "question": "¿Qué potencia de equipo se usa para este trabajo?",
+        "answer": "Usamos una sola máquina para todos nuestros servicios: una UC-P3 de láser pulsado de 300W, con fuente personalizada para Restauración Láser. Lo que cambia entre un trabajo y otro no es la potencia del equipo sino la calibración —frecuencia, ancho de pulso, velocidad de escaneo y patrón— que se ajusta al material y al contaminante. En pieza histórica la calibración se documenta y se aprueba con el responsable del proyecto antes de intervenir la obra completa."
+      },
+      {
+        "question": "¿Cuánto tarda en limpiar un metro cuadrado?",
+        "answer": "La ficha técnica del equipo da una eficiencia de limpieza de 0.08 a 8 m² por minuto. Ese rango es de cien veces a propósito: la velocidad real la define el contaminante, no la máquina. En patrimonio el ritmo lo marca el criterio de conservación, no el equipo: se trabaja deliberadamente despacio, por capas y con revisión, así que este tipo de proyecto se sitúa en el extremo lento del rango. Por eso no damos un número por metro cuadrado antes de ver el trabajo: preferimos medirlo en la evaluación y darte un estimado que se sostenga."
+      },
+      {
+        "question": "¿Cómo se calcula el costo del proyecto?",
+        "answer": "El costo sale del tiempo de equipo y operador que toma el trabajo, y ese tiempo depende de cuatro cosas: el área a tratar, el espesor y la dureza de la costra y el criterio de conservación aplicado, el acceso a la superficie (una reja calada toma más que un panel plano de la misma medida) y si trabajamos en sitio o en taller. Con fotos y medidas aproximadas damos un estimado; si el proyecto es grande o el material es dudoso, hacemos visita técnica y prueba antes de cerrar número."
+      },
+      {
+        "question": "¿Cómo sé que va a funcionar en mi material?",
+        "answer": "Haciendo una prueba, no prometiéndolo. Antes de cotizar un trabajo completo calibramos en un área pequeña y poco visible: esa prueba nos dice si el láser es el método adecuado, con qué parámetros y a qué ritmo avanza. Si la prueba muestra que el láser no es lo indicado para tu caso, te lo decimos — es preferible a dañar la superficie de un cliente."
       }
     ],
     "related": [
