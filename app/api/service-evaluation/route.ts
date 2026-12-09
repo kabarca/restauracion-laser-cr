@@ -28,6 +28,7 @@ export async function POST(request: Request) {
 
   const raw = {
     name: formData.get("name"),
+    phone: formData.get("phone"),
     workLocation: formData.get("workLocation"),
     locationProvince: formData.get("locationProvince") ?? undefined,
     locationDetail: formData.get("locationDetail") ?? undefined,
@@ -94,7 +95,12 @@ export async function POST(request: Request) {
   if (data.locationProvince) locationParts.push(labelFor(PROVINCES, data.locationProvince));
   if (data.locationDetail) locationParts.push(data.locationDetail);
 
+  // Digits-only for wa.me; assume a local CR number when no country code was typed.
+  const phoneDigits = data.phone.replace(/\D/g, "");
+  const waNumber = phoneDigits.length === 8 ? `506${phoneDigits}` : phoneDigits;
+
   const emailText = `Nombre / Empresa: ${data.name}
+Teléfono: ${data.phone}  ->  https://wa.me/${waNumber}
 Ubicación del trabajo: ${locationParts.join(" — ")}
 
 Material a restaurar: ${materialLabel}
@@ -116,7 +122,7 @@ Archivos adjuntos: ${attachments.length > 0 ? attachments.map((a) => a.filename)
     await resend.emails.send({
       from: getFromEmail(),
       to: getContactToEmail(),
-      subject: `Nueva evaluación de proyecto — ${data.name}`,
+      subject: `Nueva evaluación de proyecto — ${data.name} (${data.phone})`,
       text: emailText,
       attachments: attachments.length > 0 ? attachments : undefined,
     });

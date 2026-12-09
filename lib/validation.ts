@@ -171,6 +171,8 @@ export const contractAcceptanceSchema = z.object({
 /** Field shape for the /form/servicio project-evaluation form (app/api/service-evaluation). */
 export const serviceEvaluationSchema = z.object({
   name: z.string().min(2, "Ingresá tu nombre completo o el de tu empresa"),
+  /** The only way to reach the lead — without it a submission is anonymous. */
+  phone: z.string().min(8, "Ingresá un número de teléfono válido"),
   workLocation: z.string().min(1, "Indicá dónde se realizaría el trabajo"),
   /**
    * Only meaningful when the work is on site, so it is optional here and gated in

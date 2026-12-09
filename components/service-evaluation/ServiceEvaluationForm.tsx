@@ -65,6 +65,7 @@ export function ServiceEvaluationForm() {
   // Text fields are controlled so a step can be validated before advancing; the
   // optional "otro" inputs stay uncontrolled since nothing gates on them.
   const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
   const [dimensions, setDimensions] = useState("");
 
   const [workLocation, setWorkLocation] = useState("");
@@ -102,6 +103,8 @@ export function ServiceEvaluationForm() {
     switch (target) {
       case 1:
         if (name.trim().length < 2) return "Ingresá tu nombre completo o el de tu empresa.";
+        // Count digits, not characters: "8901 9811" and "+506 8901-9811" are both fine.
+        if (phone.replace(/\D/g, "").length < 8) return "Ingresá un número de teléfono válido.";
         if (!workLocation) return "Indicá dónde se realizaría el trabajo.";
         // Province only matters when we have to travel there.
         if (workLocation === "en-sitio" && !locationProvince) return "Seleccioná la provincia del trabajo.";
@@ -243,6 +246,7 @@ export function ServiceEvaluationForm() {
       setState("success");
       form.reset();
       setName("");
+      setPhone("");
       setDimensions("");
       setWorkLocation("");
       setLocationProvince("");
@@ -304,6 +308,22 @@ export function ServiceEvaluationForm() {
               onChange={(e) => setName(e.target.value)}
               required={on(1)}
               minLength={2}
+              className={textInputClasses}
+            />
+          </label>
+
+          <label className={cn("flex flex-col gap-2", fieldLabelClasses)}>
+            Teléfono / WhatsApp
+            <span className="text-xs font-normal text-text/50">Es la vía por la que te contactamos.</span>
+            <input
+              name="phone"
+              type="tel"
+              inputMode="tel"
+              autoComplete="tel"
+              placeholder="8888 8888"
+              value={phone}
+              onChange={(e) => setPhone(e.target.value)}
+              required={on(1)}
               className={textInputClasses}
             />
           </label>
