@@ -28,7 +28,7 @@ export default function ContactoPage() {
 
         <div className="grid gap-14 lg:grid-cols-2">
           <div className="flex flex-col gap-8">
-            <WhatsAppButton className="w-fit">Hablar por WhatsApp</WhatsAppButton>
+            <WhatsAppButton source="contacto" className="w-fit">Hablar por WhatsApp</WhatsAppButton>
             <ContactForm />
           </div>
 

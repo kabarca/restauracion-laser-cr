@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion } from "motion/react";
 import { EASE_OUT_EXPO } from "@/lib/motion";
+import { trackEvent } from "@/lib/analytics";
 
 type SubmitState = "idle" | "submitting" | "success" | "error";
 
@@ -29,6 +30,7 @@ export function ContractAcceptanceForm() {
         throw new Error(data?.error ?? "No pudimos registrar tu aceptación. Intentá de nuevo.");
       }
 
+      trackEvent("contract_accept");
       setState("success");
       form.reset();
     } catch (error) {

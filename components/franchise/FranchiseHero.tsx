@@ -19,7 +19,7 @@ export function FranchiseHero() {
             sede central — abrí en aproximadamente 1 mes.
           </p>
           <div className="flex flex-wrap items-center gap-4">
-            <WhatsAppButton message="Hola, quiero información sobre la franquicia de Restauración Láser.">
+            <WhatsAppButton source="franquicias_hero" message="Hola, quiero información sobre la franquicia de Restauración Láser.">
               Hablar por WhatsApp
             </WhatsAppButton>
             <ButtonLink href="#solicitud" variant="outline">

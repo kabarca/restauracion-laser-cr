@@ -61,7 +61,7 @@ export default function ServiciosPage() {
       <section className="py-24">
         <Container className="flex flex-col items-center gap-6 text-center">
           <h2 className="max-w-xl text-3xl font-bold sm:text-4xl">¿Tenés una superficie que necesita restauración?</h2>
-          <WhatsAppButton message="Hola, quiero cotizar un servicio de limpieza láser.">
+          <WhatsAppButton source="servicios_hub_cta" message="Hola, quiero cotizar un servicio de limpieza láser.">
             Cotizar por WhatsApp
           </WhatsAppButton>
         </Container>

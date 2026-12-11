@@ -86,7 +86,7 @@ export default async function FranchiseePage({ params }: FranchiseePageProps) {
               <p className="mt-2 text-text/80">{franchisee.address}</p>
             </div>
 
-            <WhatsAppButton
+            <WhatsAppButton source="ciudad"
               number={whatsappNumber}
               message={`Hola, quiero más información sobre los servicios en ${franchisee.cityName}.`}
               className="w-fit"

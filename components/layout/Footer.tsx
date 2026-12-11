@@ -71,7 +71,7 @@ export function Footer() {
                 </div>
               ))}
             </dl>
-            <WhatsAppButton className="w-fit" />
+            <WhatsAppButton source="footer" className="w-fit" />
             <div className="flex items-center gap-3">
               {SOCIAL_LINKS.map(({ href, label, Icon }) => (
                 <a

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion } from "motion/react";
 import { EASE_OUT_EXPO } from "@/lib/motion";
+import { trackEvent } from "@/lib/analytics";
 
 type SubmitState = "idle" | "submitting" | "success" | "error";
 
@@ -31,6 +32,7 @@ export function ContactForm() {
         throw new Error(data?.error ?? "No pudimos enviar tu mensaje. Intentá de nuevo.");
       }
 
+      trackEvent("contact_submit");
       setState("success");
       form.reset();
     } catch (error) {

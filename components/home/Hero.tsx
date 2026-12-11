@@ -24,7 +24,7 @@ export function Hero() {
           </div>
 
           <div className="flex flex-wrap items-center gap-4">
-            <WhatsAppButton message="Hola, quiero más información sobre los servicios de limpieza láser.">
+            <WhatsAppButton source="home_hero" message="Hola, quiero más información sobre los servicios de limpieza láser.">
               Hablar por WhatsApp
             </WhatsAppButton>
             <ButtonLink href="/tecnologia" variant="outline">

@@ -21,25 +21,27 @@ interface ButtonBaseProps {
 interface ButtonAsLinkProps extends ButtonBaseProps {
   href: string;
   external?: boolean;
+  /** For analytics on outbound links; the navigation itself is left to the anchor. */
+  onClick?: React.MouseEventHandler<HTMLAnchorElement>;
 }
 
 interface ButtonAsButtonProps
   extends ButtonBaseProps,
     Pick<React.ButtonHTMLAttributes<HTMLButtonElement>, "type" | "onClick" | "disabled" | "name" | "value" | "form"> {}
 
-export function ButtonLink({ variant = "primary", className, children, href, external }: ButtonAsLinkProps) {
+export function ButtonLink({ variant = "primary", className, children, href, external, onClick }: ButtonAsLinkProps) {
   const classes = cn(baseClasses, variantClasses[variant], className);
   const isExternal = external || href.startsWith("http") || href.startsWith("https://wa.me");
 
   if (isExternal) {
     return (
-      <a href={href} target="_blank" rel="noopener noreferrer" className={classes}>
+      <a href={href} target="_blank" rel="noopener noreferrer" className={classes} onClick={onClick}>
         {children}
       </a>
     );
   }
   return (
-    <Link href={href} className={classes}>
+    <Link href={href} className={classes} onClick={onClick}>
       {children}
     </Link>
   );

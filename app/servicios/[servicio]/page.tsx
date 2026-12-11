@@ -89,7 +89,7 @@ export default async function ServicioPage({ params }: { params: Promise<Params>
               ))}
             </div>
             <div className="flex flex-wrap gap-3 pt-3">
-              <WhatsAppButton message={`Hola, quiero cotizar el servicio de ${service.name.toLowerCase()}.`}>
+              <WhatsAppButton source="servicio_hero" message={`Hola, quiero cotizar el servicio de ${service.name.toLowerCase()}.`}>
                 Cotizar por WhatsApp
               </WhatsAppButton>
               <ButtonLink href="/form/servicio" variant="outline">
@@ -282,7 +282,7 @@ export default async function ServicioPage({ params }: { params: Promise<Params>
             tiempo y costo, y si el láser no es el método adecuado, también te lo decimos.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
-            <WhatsAppButton message={`Hola, quiero cotizar el servicio de ${service.name.toLowerCase()}.`}>
+            <WhatsAppButton source="servicio_cta" message={`Hola, quiero cotizar el servicio de ${service.name.toLowerCase()}.`}>
               Cotizar por WhatsApp
             </WhatsAppButton>
             <ButtonLink href="/servicios" variant="outline">

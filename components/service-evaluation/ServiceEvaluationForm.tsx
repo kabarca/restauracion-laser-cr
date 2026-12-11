@@ -9,6 +9,7 @@ import { EASE_OUT_EXPO } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 import { buildWhatsAppLink } from "@/lib/site-config";
 import { scrollElementIntoView } from "@/lib/smooth-scroll";
+import { trackEvent } from "@/lib/analytics";
 import {
   WORK_LOCATIONS,
   PROVINCES,
@@ -146,7 +147,10 @@ export function ServiceEvaluationForm() {
       setErrorMessage(problem);
       return;
     }
-    goToStep(Math.min(step + 1, LAST_STEP));
+    const reached = Math.min(step + 1, LAST_STEP);
+    // Step-level events are what reveal where a six-step form loses people.
+    trackEvent("evaluation_step", { step: reached });
+    goToStep(reached);
   }
 
   function goBack() {
@@ -243,6 +247,7 @@ export function ServiceEvaluationForm() {
         throw new Error(data?.error ?? "No pudimos enviar tu formulario. Intentá de nuevo.");
       }
 
+      trackEvent("evaluation_submit", { work_location: workLocation });
       setState("success");
       form.reset();
       setName("");
@@ -679,6 +684,7 @@ export function ServiceEvaluationForm() {
               href={whatsappFallbackHref}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackEvent("whatsapp_click", { source: "evaluation_form_fallback" })}
               className="font-semibold text-accent-link hover:underline"
             >
               Escribinos

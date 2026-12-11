@@ -8,9 +8,16 @@ export const SITE_NAME = "Restauración Láser";
  */
 export const SITE_URL = "https://www.restauracionlaser.cr";
 
-/** GA4 measurement ID. Override per-environment with NEXT_PUBLIC_GA_MEASUREMENT_ID. */
+/**
+ * GA4 measurement ID. Override per-environment with NEXT_PUBLIC_GA_MEASUREMENT_ID.
+ *
+ * `||`, not `??`: an env var that is present but empty — which is exactly how
+ * .env.local.example ships it — is `""`, and `??` only falls back on null or
+ * undefined. With `??` an empty value silently disabled analytics everywhere,
+ * including production, with no error to notice.
+ */
 export const GA_MEASUREMENT_ID =
-  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? "G-CR2PNVG94R";
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-CR2PNVG94R";
 
 export const INSTAGRAM_URL = "https://www.instagram.com/restauracionlaser.cr/";
 export const FACEBOOK_URL = "https://www.facebook.com/restauracionlaser.cr/";

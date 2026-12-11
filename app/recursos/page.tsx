@@ -18,7 +18,7 @@ export default function RecursosPage() {
           Estamos preparando guías y contenido técnico sobre limpieza láser. Mientras tanto, escribinos por
           WhatsApp si tenés una pregunta puntual.
         </p>
-        <WhatsAppButton>Hablar por WhatsApp</WhatsAppButton>
+        <WhatsAppButton source="recursos">Hablar por WhatsApp</WhatsAppButton>
       </Container>
     </section>
   );

@@ -42,7 +42,7 @@ export function MobileNav({ links }: { links: { href: string; label: string }[] 
                 {link.label}
               </Link>
             ))}
-            <WhatsAppButton className="mt-4 w-full" />
+            <WhatsAppButton source="mobile_nav" className="mt-4 w-full" />
           </motion.div>
         )}
       </AnimatePresence>

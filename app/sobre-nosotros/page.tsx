@@ -106,7 +106,7 @@ export default function SobreNosotrosPage() {
         <Container className="flex flex-col items-center gap-6 text-center">
           <h2 className="max-w-xl text-3xl font-bold sm:text-4xl">¿Querés conocer más sobre cómo trabajamos?</h2>
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <WhatsAppButton>Hablar por WhatsApp</WhatsAppButton>
+            <WhatsAppButton source="sobre_nosotros">Hablar por WhatsApp</WhatsAppButton>
             {FRANCHISES_ENABLED && (
               <ButtonLink href="/franquicias" variant="outline">
                 Ver oportunidad de franquicia
