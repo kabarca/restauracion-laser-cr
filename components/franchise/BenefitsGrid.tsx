@@ -14,8 +14,8 @@ const BENEFITS = [
     span: "",
   },
   {
-    title: "Capacitación certificada",
-    description: "24 horas de capacitación práctica, incluyendo certificación de seguridad Clase IV.",
+    title: "Capacitación práctica",
+    description: "24 horas de operación acompañada hasta que manejes el equipo con confianza, no un curso teórico.",
     span: "",
   },
   {

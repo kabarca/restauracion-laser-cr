@@ -15,7 +15,7 @@ export function FranchiseHero() {
             Tu propio negocio de limpieza láser, con territorio exclusivo
           </h1>
           <p className="max-w-xl text-lg text-text/70">
-            Equipo de marca propia, capacitación certificada de 24 horas y soporte continuo desde la
+            Equipo de marca propia, 24 horas de capacitación práctica y soporte continuo desde la
             sede central — abrí en aproximadamente 1 mes.
           </p>
           <div className="flex flex-wrap items-center gap-4">

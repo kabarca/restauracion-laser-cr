@@ -25,7 +25,7 @@ export function FranchiseTeaser() {
         </ScrollReveal>
         <ScrollReveal variant="fade-up" delay={0.2}>
           <p className="max-w-xl text-lg text-surface/70">
-            Equipo de marca propia, capacitación certificada y soporte continuo — desde{" "}
+            Equipo de marca propia, capacitación práctica y soporte continuo — desde{" "}
             ${FRANCHISE_ENTRY_FEE_USD.toLocaleString("es-CR")} USD.
           </p>
         </ScrollReveal>
