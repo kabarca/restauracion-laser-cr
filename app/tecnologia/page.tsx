@@ -107,6 +107,42 @@ export default function TecnologiaPage() {
             eyebrow="Láser vs. métodos tradicionales"
             title="¿Cómo el láser se compara con otros métodos de limpieza profunda?"
           />
+
+          {/*
+            Prose before the table, deliberately. A table is easy to scan but hard to
+            quote: an AI answer engine summarising "laser vs sandblasting" can lift a
+            self-contained paragraph, not a three-column grid. The table keeps the
+            detail for a reader who is comparing; this answers the question for one
+            who is asking.
+          */}
+          <div className="flex max-w-3xl flex-col gap-4 text-text/75">
+            <p>
+              La diferencia de fondo entre la limpieza láser y los métodos tradicionales es el
+              contacto. El sandblasting limpia por impacto: lanza abrasivo contra la superficie y
+              arranca el contaminante junto con una capa del material base, lo que en una pieza
+              mecanizada significa perder tolerancia y en lámina delgada significa deformarla. Los
+              decapantes químicos limpian por disolución: penetran el poro, no distinguen entre
+              capas y obligan a neutralizar y desechar el residuo. El láser no toca la pieza — un
+              pulso de luz es absorbido por el contaminante, que se vaporiza, mientras el material
+              base refleja esa longitud de onda y queda intacto.
+            </p>
+            <p>
+              Eso cambia tres cosas en la práctica. Primero, el control: se decide cuánta capa se
+              remueve y el proceso se detiene ahí, en lugar de depender del pulso de quien sostiene
+              la herramienta. Segundo, el residuo: no hay arena que recoger ni solvente que
+              neutralizar, solo partícula seca capturada por extracción en el punto de trabajo.
+              Tercero, el acceso: al ser un haz y no un chorro, entra en roscas, cordones de
+              soldadura, relieves y esquinas sin enmascarar lo que no se debe tocar.
+            </p>
+            <p>
+              El costo de esa precisión es el tiempo. Sobre superficies grandes y contaminación muy
+              gruesa el abrasivo sigue siendo más rápido por metro cuadrado, y lo decimos cuando es
+              el caso. El láser gana cuando el material base importa más que la velocidad: piezas
+              con tolerancia, madera, patrimonio, lámina delgada, moldes mecanizados y cualquier
+              superficie que no se pueda reemplazar si el método se pasa de la raya.
+            </p>
+          </div>
+
           <div className="overflow-hidden rounded-brand border border-text/10">
             <div className="grid grid-cols-3 gap-4 bg-ink px-5 py-4 text-surface">
               <span className="text-sm font-semibold uppercase tracking-wide">Criterio</span>
