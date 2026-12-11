@@ -15,9 +15,11 @@ const VALUE_PROPS = [
     description: "Controlamos exactamente qué capa se remueve, preservando el material base intacto.",
   },
   {
+    // Shield-and-check icon kept: it now stands for "we verify before we touch",
+    // which is the actual differentiator and one we can stand behind.
     icon: "certified",
-    title: "Operadores certificados",
-    description: "Certificación de seguridad láser Clase IV en cada proyecto, sin importar el tamaño.",
+    title: "Prueba antes de intervenir",
+    description: "Calibramos en un área discreta y te decimos si el láser no es el método adecuado, antes de tocar la pieza completa.",
   },
   {
     icon: "on-site",

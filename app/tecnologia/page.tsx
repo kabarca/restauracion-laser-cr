@@ -57,7 +57,7 @@ const COMPARISON = [
   { label: "Daño al material base", laser: "Ninguno — proceso sin contacto", alternativa: "Desgaste y pérdida de tolerancia" },
   { label: "Residuo generado", laser: "Mínimo, capturado por extracción", alternativa: "Arena, químicos o solventes a desechar" },
   { label: "Precisión", laser: "Control por capa, milimétrico", alternativa: "Difícil de controlar la profundidad" },
-  { label: "Seguridad del operador", laser: "Certificación Clase IV, protocolos claros", alternativa: "Exposición a polvo y químicos" },
+  { label: "Seguridad del operador", laser: "Sin polvo abrasivo ni solventes en suspensión", alternativa: "Exposición a polvo y químicos" },
 ];
 
 export default function TecnologiaPage() {
