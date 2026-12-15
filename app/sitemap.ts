@@ -15,6 +15,7 @@ const STATIC_ROUTES = [
   "/sobre-nosotros",
   "/contacto",
   "/zonas",
+  "/alternativa-al-sandblasting",
   "/form/servicio",
   "/contrato",
   "/aviso-legal",

@@ -12,6 +12,12 @@
     "answer": "Sí, con las precauciones del caso. Es un láser Clase IV, así que se trabaja con protección ocular y el área delimitada mientras el equipo está en operación. Sobre el material, el proceso no lo daña cuando se calibra correctamente — y por eso siempre hacemos una prueba en un área discreta antes de intervenir la pieza completa."
   },
   {
+    "id": "faq-precio",
+    "category": "general",
+    "question": "¿Cuánto cuesta la limpieza láser?",
+    "answer": "Cobramos por hora de operación: ₡60.000 por hora en trabajos residenciales y ₡75.000 por hora en industriales, todo con factura. El proyecto se cotiza completo después de una prueba en 1 m², que es la que define el ritmo real sobre tu material. La visita residencial cuesta ₡15.000 y se abona al trabajo si lo contratás; en proyectos industriales la visita no tiene cargo."
+  },
+  {
     "id": "cotizacion-como-funciona",
     "category": "general",
     "question": "¿Cómo solicito una cotización?",

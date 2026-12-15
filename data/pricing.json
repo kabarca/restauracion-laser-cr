@@ -1,0 +1,27 @@
+{
+  "currency": "CRC",
+  "note": "Solo tarifas públicas. Las cifras internas del modelo financiero no se publican en el sitio.",
+  "tiers": [
+    {
+      "id": "residencial",
+      "label": "Residencial",
+      "rate": "₡60.000",
+      "unit": "por hora",
+      "detail": "Se cotiza por proyecto. Antes de arrancar hacemos una prueba en 1 m² para calibrar y estimar el tiempo real del trabajo.",
+      "machines": "120W, 300W o 500W según el material"
+    },
+    {
+      "id": "industrial",
+      "label": "Industrial",
+      "rate": "₡75.000",
+      "unit": "por hora",
+      "detail": "Para planta, taller y maquinaria. Sin cargo por visita técnica.",
+      "machines": "300W o 500W"
+    }
+  ],
+  "visit": {
+    "fee": "₡15.000",
+    "detail": "La visita residencial tiene un costo de ₡15.000 que se abona al trabajo si lo contratás. En proyectos industriales la visita no tiene cargo."
+  },
+  "invoice": "Todo se factura."
+}

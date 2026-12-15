@@ -118,6 +118,29 @@ export const serviceAreaSchema = z.object({
 });
 export const serviceAreasSchema = z.array(serviceAreaSchema);
 
+/**
+ * Public rates only. The source document also carries revenue projections, EBITDA
+ * and net profit — those are internal and must never reach a page.
+ */
+export const pricingSchema = z.object({
+  currency: z.string(),
+  note: z.string(),
+  tiers: z
+    .array(
+      z.object({
+        id: z.string(),
+        label: z.string(),
+        rate: z.string(),
+        unit: z.string(),
+        detail: z.string(),
+        machines: z.string(),
+      }),
+    )
+    .min(1),
+  visit: z.object({ fee: z.string(), detail: z.string() }),
+  invoice: z.string(),
+});
+
 export const faqSchema = z.object({
   id: z.string(),
   category: z.enum(["general", "servicios", "franquicias"]),

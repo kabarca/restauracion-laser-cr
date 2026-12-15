@@ -33,6 +33,7 @@ const FOOTER_NAV = [
   { href: "/tecnologia", label: "Tecnología" },
   ...(FRANCHISES_ENABLED ? [{ href: "/franquicias", label: "Franquicias" }] : []),
   { href: "/zonas", label: "Zonas de Servicio" },
+  { href: "/alternativa-al-sandblasting", label: "Láser vs. Sandblasting" },
   { href: "/sobre-nosotros", label: "Sobre Nosotros" },
   { href: "/contacto", label: "Contacto" },
   { href: "/form/servicio", label: "Evaluar mi Proyecto" },

@@ -84,6 +84,14 @@ export interface ServiceArea {
   services: string[];
 }
 
+export interface Pricing {
+  currency: string;
+  note: string;
+  tiers: { id: string; label: string; rate: string; unit: string; detail: string; machines: string }[];
+  visit: { fee: string; detail: string };
+  invoice: string;
+}
+
 export type FaqCategory = "general" | "servicios" | "franquicias";
 
 export interface Faq {
