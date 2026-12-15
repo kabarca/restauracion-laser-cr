@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { franchisees, services } from "@/lib/content";
+import { franchisees, services, serviceAreas } from "@/lib/content";
 import { FRANCHISES_ENABLED, SITE_URL } from "@/lib/site-config";
 
 /**
@@ -14,6 +14,7 @@ const STATIC_ROUTES = [
   ...(FRANCHISES_ENABLED ? ["/franquicias"] : []),
   "/sobre-nosotros",
   "/contacto",
+  "/zonas",
   "/form/servicio",
   "/contrato",
   "/aviso-legal",
@@ -40,9 +41,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_URL}/servicios/${service.slug}`,
   }));
 
+  // Service areas are independent of the franchise flag by design.
+  const areaEntries: MetadataRoute.Sitemap = serviceAreas.map((area) => ({
+    url: `${SITE_URL}/zonas/${area.slug}`,
+  }));
+
   const franchiseeEntries: MetadataRoute.Sitemap = (FRANCHISES_ENABLED ? franchisees : []).map((f) => ({
     url: `${SITE_URL}/${f.countryCode}/${f.citySlug}`,
   }));
 
-  return [...staticEntries, ...serviceEntries, ...franchiseeEntries];
+  return [...staticEntries, ...serviceEntries, ...areaEntries, ...franchiseeEntries];
 }

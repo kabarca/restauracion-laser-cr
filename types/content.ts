@@ -73,6 +73,17 @@ export interface ServicePage {
   related: string[];
 }
 
+export interface ServiceArea {
+  slug: string;
+  name: string;
+  metaTitle: string;
+  metaDescription: string;
+  lede: string;
+  cantons: string[];
+  focus: string[];
+  services: string[];
+}
+
 export type FaqCategory = "general" | "servicios" | "franquicias";
 
 export interface Faq {

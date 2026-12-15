@@ -3,6 +3,7 @@ import territoriesRaw from "@/data/territories.json";
 import machineSpecsRaw from "@/data/machine-specs.json";
 import servicesRaw from "@/data/services.json";
 import servicePagesRaw from "@/data/service-pages.json";
+import serviceAreasRaw from "@/data/service-areas.json";
 import faqRaw from "@/data/faq.json";
 import franchiseComparisonRaw from "@/data/franchise-comparison.json";
 import onboardingStepsRaw from "@/data/onboarding-steps.json";
@@ -13,6 +14,7 @@ import {
   machineSpecsSchema,
   servicesSchema,
   servicePagesSchema,
+  serviceAreasSchema,
   faqsSchema,
   franchiseComparisonSchema,
   onboardingStepsSchema,
@@ -27,6 +29,7 @@ export const territories = territoriesSchema.parse(territoriesRaw);
 export const machineSpecs = machineSpecsSchema.parse(machineSpecsRaw);
 export const services = servicesSchema.parse(servicesRaw);
 export const servicePages = servicePagesSchema.parse(servicePagesRaw);
+export const serviceAreas = serviceAreasSchema.parse(serviceAreasRaw);
 export const faqs = faqsSchema.parse(faqRaw);
 export const franchiseComparison = franchiseComparisonSchema.parse(franchiseComparisonRaw);
 export const onboardingSteps = onboardingStepsSchema.parse(onboardingStepsRaw).sort((a, b) => a.order - b.order);
@@ -38,6 +41,10 @@ export function getFranchisee(countryCode: string, citySlug: string) {
 
 export function getFranchiseeById(id: string) {
   return franchisees.find((f) => f.id === id);
+}
+
+export function getServiceArea(slug: string) {
+  return serviceAreas.find((a) => a.slug === slug);
 }
 
 export function getServicePage(slug: string) {

@@ -1,5 +1,5 @@
 import { FACEBOOK_URL, INSTAGRAM_URL, OPENING_HOURS, SITE_NAME, SITE_URL, WHATSAPP_NUMBER } from "@/lib/site-config";
-import type { Faq, Franchisee, Service, Territory } from "@/types/content";
+import type { Faq, Franchisee, Service, ServiceArea, Territory } from "@/types/content";
 
 export function organizationSchema() {
   return {
@@ -117,6 +117,30 @@ export function serviceSchema(service: Service, description: string) {
     url: `${SITE_URL}/servicios/${service.slug}`,
     provider: { "@id": `${SITE_URL}/#business` },
     areaServed: { "@type": "Country", name: "Costa Rica" },
+    availableChannel: {
+      "@type": "ServiceChannel",
+      serviceUrl: `${SITE_URL}/form/servicio`,
+      servicePhone: WHATSAPP_NUMBER,
+    },
+  };
+}
+
+/**
+ * A service-area page. Service + areaServed naming the actual cantons is what ties
+ * these pages to local intent; `provider` points at the one business entry emitted
+ * from the layout so Google does not read seven zones as seven businesses.
+ */
+export function areaServiceSchema(area: ServiceArea) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${SITE_URL}/zonas/${area.slug}#service`,
+    name: `Limpieza láser en ${area.name}`,
+    description: area.metaDescription,
+    serviceType: "Limpieza y restauración con láser",
+    url: `${SITE_URL}/zonas/${area.slug}`,
+    provider: { "@id": `${SITE_URL}/#business` },
+    areaServed: area.cantons.map((name) => ({ "@type": "City", name })),
     availableChannel: {
       "@type": "ServiceChannel",
       serviceUrl: `${SITE_URL}/form/servicio`,

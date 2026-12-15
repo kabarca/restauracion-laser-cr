@@ -97,6 +97,27 @@ export const servicePageSchema = z.object({
 });
 export const servicePagesSchema = z.record(z.string(), servicePageSchema);
 
+/**
+ * A geographic area we serve. The zones mirror the franchise territories in
+ * data/territories.json — same coverage, same cantons — but live in their own file
+ * and are NOT gated on FRANCHISES_ENABLED: the company serves these areas directly
+ * whether or not franchising is being offered, and tying local SEO to that flag is
+ * exactly what took the city pages down last time.
+ */
+export const serviceAreaSchema = z.object({
+  slug: z.string(),
+  name: z.string(),
+  metaTitle: z.string(),
+  metaDescription: z.string(),
+  lede: z.string(),
+  cantons: z.array(z.string()).min(1),
+  /** What this zone actually calls us for — the reason each page differs. */
+  focus: z.array(z.string()).min(1),
+  /** Service slugs most relevant here, in priority order. */
+  services: z.array(z.string()).min(1),
+});
+export const serviceAreasSchema = z.array(serviceAreaSchema);
+
 export const faqSchema = z.object({
   id: z.string(),
   category: z.enum(["general", "servicios", "franquicias"]),

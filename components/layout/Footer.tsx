@@ -32,6 +32,7 @@ const FOOTER_NAV = [
   { href: "/servicios", label: "Servicios" },
   { href: "/tecnologia", label: "Tecnología" },
   ...(FRANCHISES_ENABLED ? [{ href: "/franquicias", label: "Franquicias" }] : []),
+  { href: "/zonas", label: "Zonas de Servicio" },
   { href: "/sobre-nosotros", label: "Sobre Nosotros" },
   { href: "/contacto", label: "Contacto" },
   { href: "/form/servicio", label: "Evaluar mi Proyecto" },

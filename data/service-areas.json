@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "escazu-santa-ana",
+    "name": "Escazú y Santa Ana",
+    "metaTitle": "Limpieza láser en Escazú y Santa Ana",
+    "metaDescription": "Servicio de limpieza y restauración láser en Escazú, Santa Ana, Mora y Ciudad Colón. Trabajamos en sitio, sin químicos ni abrasivos. Pedí tu cotización.",
+    "lede": "Es la zona donde está nuestra sede, en Lindora, así que es también donde llegamos más rápido. Residencial de gama alta, condominios y oficinas en un corredor con mucha construcción reciente y mucha madera expuesta al clima del Valle Central.",
+    "cantons": ["Escazú", "Santa Ana", "Mora", "Ciudad Colón", "Puriscal", "Guácima"],
+    "focus": [
+      "Terrazas, decks y mobiliario de teca con barniz craquelado y grisado por sol y lluvia",
+      "Portones, rejas y barandas de hierro con óxido por humedad sostenida",
+      "Chimeneas y hogares de piedra con hollín acumulado",
+      "Fachadas y tapias con moho y biofilm en paredes de sombra",
+      "Piezas y esculturas de valor en residencias y espacios comunes"
+    ],
+    "services": ["restauracion-de-madera-y-teca", "remocion-de-oxido", "remocion-de-hollin", "remocion-de-moho-y-biofilm"]
+  },
+  {
+    "slug": "curridabat-san-pedro",
+    "name": "Curridabat y San Pedro",
+    "metaTitle": "Limpieza láser en Curridabat, San Pedro y Tres Ríos",
+    "metaDescription": "Limpieza y restauración láser en Curridabat, San Pedro, Tres Ríos, Moravia y Tibás. Servicio en sitio, sin abrasivos. Pedí tu cotización.",
+    "lede": "El este del área metropolitana mezcla residencial consolidado con comercio y locales de calle. Dos cosas dominan los trabajos acá: superficies de madera y metal con años de intemperie, y fachadas comerciales con grafiti recurrente.",
+    "cantons": ["Curridabat", "Tres Ríos", "Montes de Oca", "San Pedro", "Guadalupe", "Moravia", "Tibás"],
+    "focus": [
+      "Fachadas de local comercial con grafiti repetido, sin dejar sombra del rayado",
+      "Cortinas metálicas, rótulos y mobiliario urbano",
+      "Portones y estructura metálica residencial con corrosión",
+      "Madera de puertas, portones y mobiliario con barniz vencido",
+      "Muros y aceras con moho y capa resbalosa"
+    ],
+    "services": ["remocion-de-grafiti", "remocion-de-oxido", "restauracion-de-madera-y-teca", "remocion-de-moho-y-biofilm"]
+  },
+  {
+    "slug": "heredia-belen",
+    "name": "Heredia y Belén",
+    "metaTitle": "Limpieza láser industrial en Heredia y Belén",
+    "metaDescription": "Limpieza láser para planta y taller en Heredia, Belén, San Joaquín y Santo Domingo: maquinaria, moldes y estructura, sin desmontar el equipo.",
+    "lede": "Belén y San Joaquín concentran manufactura y servicios en un corredor industrial compacto. Acá el costo del trabajo casi nunca es la limpieza: es el paro de línea, y por eso la mayoría de lo que hacemos en la zona es en sitio y en ventana programada.",
+    "cantons": ["Belén", "San Joaquín de Flores", "San Rafael", "Santo Domingo"],
+    "focus": [
+      "Reductores, cajas de engranes y maquinaria desengrasada sin desmontar",
+      "Moldes de inyección limpiados sin perder tolerancia de cavidad",
+      "Estructura metálica y equipo de planta con óxido",
+      "Preparación de superficie antes de repintar o inspeccionar",
+      "Trabajo en ventana de paro programado, coordinado con mantenimiento"
+    ],
+    "services": ["remocion-de-grasa-y-aceite", "limpieza-de-moldes-de-inyeccion", "remocion-de-oxido", "remocion-de-pintura-y-recubrimientos"]
+  },
+  {
+    "slug": "alajuela-coyol",
+    "name": "Alajuela y el Coyol",
+    "metaTitle": "Limpieza láser en zona franca: Alajuela y el Coyol",
+    "metaDescription": "Limpieza láser para planta y manufactura en Alajuela, Coyol, San Ramón y Palmares: moldes, maquinaria y estructura, sin paro prolongado.",
+    "lede": "El Coyol y Alajuela Centro son el corazón de la manufactura en zona franca del país. Es la zona donde más piden limpieza de moldes y desengrase de maquinaria, y donde más pesa poder trabajar sin desarmar el equipo ni sacar la herramienta de planta.",
+    "cantons": ["Alajuela Centro", "Coyol", "San Rafael", "Naranjo", "Palmares", "San Ramón"],
+    "focus": [
+      "Moldes de inyección con polímero quemado y venteos tapados",
+      "Herramental y matricería de precisión, sin abrasivo ni pulido manual",
+      "Desengrase de maquinaria y bancadas con grasa carbonizada",
+      "Estructura, bridas y superficies de apoyo antes de inspección",
+      "Intervención con desmontaje parcial o nulo, en paro programado"
+    ],
+    "services": ["limpieza-de-moldes-de-inyeccion", "remocion-de-grasa-y-aceite", "remocion-de-oxido", "remocion-de-pintura-y-recubrimientos"]
+  },
+  {
+    "slug": "cartago",
+    "name": "Cartago",
+    "metaTitle": "Limpieza láser en Cartago y El Guarco",
+    "metaDescription": "Limpieza y restauración láser en Cartago, El Guarco, Paraíso y La Lima: maquinaria, estructura y patrimonio, sin químicos ni abrasivos.",
+    "lede": "Cartago combina industria, agroindustria y uno de los patrimonios construidos más densos del país. Es la zona donde con más frecuencia aparecen los dos extremos del método: equipo pesado de planta y piedra histórica que no admite ningún abrasivo.",
+    "cantons": ["Cartago Centro", "El Guarco", "Paraíso", "La Lima"],
+    "focus": [
+      "Maquinaria agroindustrial y de planta con grasa y óxido",
+      "Estructura metálica expuesta al clima frío y húmedo de la zona",
+      "Piedra, cantería y elementos patrimoniales con costra negra",
+      "Fachadas institucionales y de municipalidad",
+      "Piezas con relieve o talla donde el abrasivo redondearía el detalle"
+    ],
+    "services": ["remocion-de-oxido", "restauracion-patrimonial", "remocion-de-grasa-y-aceite", "remocion-de-moho-y-biofilm"]
+  },
+  {
+    "slug": "guanacaste",
+    "name": "Guanacaste",
+    "metaTitle": "Limpieza láser en Guanacaste: Tamarindo, Flamingo, Papagayo",
+    "metaDescription": "Restauración láser en Guanacaste — Tamarindo, Flamingo, Las Catalinas, Nosara y Papagayo. Teca, corrosión salina y moho en propiedades costeras.",
+    "lede": "La costa de Guanacaste castiga los materiales de una forma que el Valle Central no: salinidad constante, sol directo y humedad. En propiedades y hoteles de la zona, la teca y el metal expuesto envejecen en meses, no en años.",
+    "cantons": ["Liberia", "Papagayo", "Tamarindo", "Las Catalinas", "Flamingo", "Nosara", "Santa Teresa"],
+    "focus": [
+      "Decks, pérgolas y mobiliario de teca grisados por sol y salitre",
+      "Corrosión salina en portones, herrajes, barandas y estructura",
+      "Moho y biofilm en muros, terrazas y aceras con humedad costera",
+      "Mantenimiento de propiedades de alquiler entre temporadas",
+      "Hotelería y condominios con volumen de superficie y ventanas cortas"
+    ],
+    "services": ["restauracion-de-madera-y-teca", "remocion-de-oxido", "remocion-de-moho-y-biofilm", "remocion-de-pintura-y-recubrimientos"]
+  },
+  {
+    "slug": "pacifico-central",
+    "name": "Pacífico Central",
+    "metaTitle": "Limpieza láser en Jacó, Quepos y Manuel Antonio",
+    "metaDescription": "Restauración láser en el Pacífico Central — Jacó, Herradura, Quepos y Manuel Antonio. Madera, óxido y moho en clima costero húmedo.",
+    "lede": "El Pacífico Central suma a la salinidad una humedad mucho más alta y una estación lluviosa larga. El resultado práctico es que el biofilm y el moho vuelven rápido, y que la madera exterior pide mantenimiento con más frecuencia que en la costa norte.",
+    "cantons": ["Jacó", "Herradura", "Quepos", "Manuel Antonio"],
+    "focus": [
+      "Moho, algas y biofilm en muros, terrazas y aceras",
+      "Madera y teca exterior con grisado y barniz vencido",
+      "Óxido en estructura, barandas y herrajes frente al mar",
+      "Propiedades de alquiler y hotelería con recambio de temporada",
+      "Marinas y embarcaderos con corrosión y suciedad acumulada"
+    ],
+    "services": ["remocion-de-moho-y-biofilm", "restauracion-de-madera-y-teca", "remocion-de-oxido", "remocion-de-grasa-y-aceite"]
+  }
+]
