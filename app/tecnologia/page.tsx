@@ -1,3 +1,4 @@
+import { Check, Minus } from "lucide-react";
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -88,7 +89,34 @@ export default function TecnologiaPage() {
 
       <section className="py-24">
         <Container className="flex flex-col gap-10">
-          <SectionHeading eyebrow="Cómo funciona" title="La física detrás de cada pulso" />
+          <SectionHeading eyebrow="Cómo funciona" title="El pulso levanta el óxido, no el acero" />
+
+          {/* Self-contained explanation before the interactive diagram: the diagram
+              needs hover to reveal anything, so a reader who does not interact — or an
+              answer engine reading the page — would otherwise get no explanation. */}
+          <p className="max-w-3xl text-lg text-text/75">
+            El haz de fibra es absorbido por la capa de óxido, pintura o suciedad que está sobre la
+            superficie. Esa capa se calienta de golpe y se desprende, mientras el material base —que
+            refleja esa longitud de onda en lugar de absorberla— recibe muchísima menos energía. El
+            contaminante se va; el sustrato se queda.
+          </p>
+
+          <div className="grid gap-6 sm:grid-cols-3">
+            {[
+              { n: "1", t: "Absorbe", d: "El haz actúa sobre el óxido, la escama o el recubrimiento que está sobre la superficie." },
+              { n: "2", t: "Desprende", d: "Esa capa se vaporiza o se fractura y se captura al instante por extracción." },
+              { n: "3", t: "Se detiene en el metal", d: "El material base limpio refleja la mayor parte de la energía, así que el proceso se autolimita." },
+            ].map((step) => (
+              <div key={step.n} className="flex flex-col gap-2 rounded-brand border border-text/10 bg-bg p-6">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-accent text-sm font-bold text-surface">
+                  {step.n}
+                </span>
+                <span className="font-display text-lg font-bold">{step.t}</span>
+                <span className="text-sm text-text/70">{step.d}</span>
+              </div>
+            ))}
+          </div>
+
           <ScrollReveal variant="fade-up">
             <LaserPhysicsDiagram
               steps={LASER_PHYSICS_STEPS}
@@ -96,6 +124,90 @@ export default function TecnologiaPage() {
               imageAlt="Diagrama del proceso de limpieza láser: pulso infrarrojo, absorción del contaminante, plasma del material y extracción del residuo"
             />
           </ScrollReveal>
+
+          <p className="max-w-3xl text-text/75">
+            <strong className="text-text">Qué tan limpio y qué tan rápido</strong> depende del espesor
+            de la capa, del tipo de contaminante, del material base, de la potencia del equipo y del
+            ancho de escaneo. Por eso probamos sobre tu material y te damos el resultado medido en tu
+            caso, en lugar de prometer una velocidad fija que no se sostiene en todas las superficies.
+          </p>
+        </Container>
+      </section>
+
+      <WaveDivider className="mx-auto max-w-3xl" />
+
+      {/* Pulsed vs continuous: the distinction that decides whether thin sheet warps
+          and whether wood scorches. Our UC-P3 is a pulsed unit. */}
+      <section className="py-24">
+        <Container className="flex flex-col gap-10">
+          <SectionHeading
+            eyebrow="Pulsado vs. continuo"
+            title="No todo equipo que se llama «láser de limpieza» hace lo mismo"
+          />
+
+          <p className="max-w-3xl text-lg text-text/75">
+            Hay dos familias de equipo y la diferencia no es de marca, es de física. Un láser
+            <strong className="text-text"> pulsado</strong> entrega la energía en ráfagas de
+            nanosegundos: la potencia pico es altísima, pero cada pulso termina antes de que el calor
+            alcance a conducirse al material base. Un láser{" "}
+            <strong className="text-text">continuo</strong> mantiene el haz encendido y limpia por
+            calentamiento sostenido, así que entrega mucho más calor al sustrato. Nuestro equipo es
+            pulsado, y en los materiales que trabajamos esa es justamente la diferencia que importa.
+          </p>
+
+          <div className="grid gap-6 lg:grid-cols-2">
+            <div className="flex flex-col gap-5 rounded-brand border border-accent/30 bg-accent/5 p-7">
+              <span className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
+                Pulsado — lo que usamos
+              </span>
+              <h3 className="font-display text-2xl font-bold">Calor que no alcanza a entrar</h3>
+              <ul className="flex flex-col gap-3">
+                {[
+                  "Pulsos de nanosegundos: el contaminante se ablaciona antes de que el calor se conduzca",
+                  "Zona afectada por el calor mínima, medida en micras",
+                  "Lámina delgada que no se ondula: carrocería, herrajes, piezas finas",
+                  "Madera y teca sin quemar la fibra; patrimonio sin alterar la piedra",
+                  "Moldes y matricería que conservan su tolerancia",
+                  "Control por capa: se puede parar donde se decida",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-3 text-text/80">
+                    <Check className="mt-1 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="flex flex-col gap-5 rounded-brand border border-text/10 bg-bg p-7">
+              <span className="text-sm font-semibold uppercase tracking-[0.2em] text-text/50">
+                Continuo (CW)
+              </span>
+              <h3 className="font-display text-2xl font-bold">Más rápido, más caliente</h3>
+              <ul className="flex flex-col gap-3">
+                {[
+                  "Haz constante: limpia por calentamiento sostenido del contaminante",
+                  "Mayor potencia media, así que rinde más en capas muy gruesas",
+                  "Transfiere bastante más calor al material base",
+                  "Riesgo real de deformar lámina delgada y de quemar madera",
+                  "Puede alterar el temple o el acabado de una pieza tratada",
+                  "Equipos típicamente más baratos, de ahí que abunden",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-3 text-text/70">
+                    <Minus className="mt-1 h-4 w-4 shrink-0 text-text/40" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <p className="max-w-3xl text-text/70">
+            Esto no quiere decir que el continuo no sirva: en desincrustado pesado de piezas robustas,
+            donde el calor no compromete nada y lo que manda es el rendimiento, cumple y sale más
+            barato. Pero si la pieza es delgada, tiene tolerancia, es de madera o es irremplazable, la
+            pregunta que conviene hacerle a cualquier proveedor —a nosotros incluidos— es si el equipo
+            es pulsado o continuo.
+          </p>
         </Container>
       </section>
 
