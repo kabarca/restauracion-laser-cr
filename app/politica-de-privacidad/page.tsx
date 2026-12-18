@@ -33,8 +33,10 @@ export default function PoliticaDePrivacidadPage() {
           <div>
             <h2 className="mb-2 text-xl font-bold">Finalidad del tratamiento</h2>
             <p>
-              Usamos estos datos exclusivamente para responder tu consulta, coordinar un servicio. No vendemos ni compartimos tus datos con terceros con
-              fines publicitarios.
+              Usamos estos datos exclusivamente para responder tu consulta y coordinar un servicio. No
+              vendemos tus datos personales, y lo que nos dejás en un formulario — nombre, teléfono,
+              correo — nunca se comparte con plataformas publicitarias. Sí compartimos datos técnicos de
+              navegación con los servicios de medición que se detallan abajo.
             </p>
           </div>
 
@@ -42,8 +44,10 @@ export default function PoliticaDePrivacidadPage() {
             <h2 className="mb-2 text-xl font-bold">Terceros involucrados en el tratamiento</h2>
             <p>
               Utilizamos Resend como proveedor de envío de correo electrónico para procesar los mensajes de
-              los formularios, y Google Maps para mostrar la ubicación de nuestra sede — ambos servicios
-              pueden procesar datos técnicos de tu visita conforme a sus propias políticas de privacidad.
+              los formularios, Google Maps para mostrar la ubicación de nuestra sede, Google Analytics 4
+              para medir el uso del sitio y el píxel de Meta para medir el rendimiento de nuestra publicidad
+              en Facebook e Instagram. Todos estos servicios pueden procesar datos técnicos de tu visita
+              conforme a sus propias políticas de privacidad.
             </p>
           </div>
 
@@ -67,9 +71,14 @@ export default function PoliticaDePrivacidadPage() {
           <div>
             <h2 className="mb-2 text-xl font-bold">Cookies</h2>
             <p>
-              Este sitio no utiliza cookies de seguimiento publicitario ni analítica de terceros. El mapa
-              embebido de Google Maps puede establecer sus propias cookies técnicas conforme a la política
-              de privacidad de Google.
+              Este sitio utiliza cookies y tecnologías similares de terceros con fines de analítica y
+              publicidad: Google Analytics 4 mide cómo se usa el sitio, y el píxel de Meta mide el
+              rendimiento de nuestros anuncios en Facebook e Instagram. Estas herramientas registran
+              páginas vistas y acciones como abrir WhatsApp o enviar un formulario, y pueden asociarlas a
+              un identificador de tu navegador o a tu cuenta de Meta si tenés la sesión iniciada. Podés
+              bloquearlas desde la configuración de tu navegador o con una extensión de bloqueo, sin que
+              eso afecte el funcionamiento del sitio. El mapa embebido de Google Maps puede establecer sus
+              propias cookies técnicas conforme a la política de privacidad de Google.
             </p>
           </div>
         </div>

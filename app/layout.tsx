@@ -6,6 +6,7 @@ import { SmoothScrollProvider } from "@/components/layout/SmoothScrollProvider";
 import { WhatsAppFloatingCTA } from "@/components/whatsapp/WhatsAppFloatingCTA";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
+import { MetaPixel } from "@/components/analytics/MetaPixel";
 import { headquartersSchema, organizationSchema } from "@/lib/structured-data";
 import { franchisees } from "@/lib/content";
 import { SITE_URL, TITLE_SUFFIX } from "@/lib/site-config";
@@ -60,6 +61,7 @@ export default function RootLayout({
         <JsonLd data={organizationSchema()} />
         {headquarters && <JsonLd data={headquartersSchema(headquarters)} />}
         <GoogleAnalytics />
+        <MetaPixel />
         <SmoothScrollProvider>
           <Header />
           <div id="main-content" className="flex flex-1 flex-col">

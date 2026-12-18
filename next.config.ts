@@ -5,8 +5,15 @@ import type { NextConfig } from "next";
  *
  * What the site actually loads at runtime, which is what this allows:
  * - GA4 (gtag.js from googletagmanager, beacons to google-analytics)
+ * - the Meta Pixel (fbevents.js from connect.facebook.net, beacons to facebook.com)
  * - the Google Maps embed on /contacto
  * - everything else from our own origin
+ *
+ * Every analytics host has to be listed in THREE places, which is easy to half-do:
+ * the script host in script-src, and the beacon host in BOTH img-src (the pixel
+ * sends events as an <img>, and the <noscript> fallback is literally one) and
+ * connect-src (newer fbevents builds prefer fetch). Miss one and the tool fails
+ * silently in production while working fine in a CSP-less dev setup.
  *
  * Fonts are NOT listed: next/font/google downloads and self-hosts them at build
  * time, so there is no request to fonts.gstatic.com to allow.
@@ -26,11 +33,11 @@ const isDev = process.env.NODE_ENV === "development";
 
 const CSP = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com https://connect.facebook.net`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com",
+  "img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://www.facebook.com",
   "font-src 'self' data:",
-  "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
+  "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.facebook.com https://connect.facebook.net",
   "frame-src https://www.google.com",
   "object-src 'none'",
   "base-uri 'self'",

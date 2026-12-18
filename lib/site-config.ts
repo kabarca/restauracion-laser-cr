@@ -99,3 +99,13 @@ export function buildWhatsAppLink(message?: string, number: string = WHATSAPP_NU
 export const TITLE_SUFFIX = ` | ${SITE_NAME}`;
 export const MAX_TITLE_LENGTH = 60;
 export const MAX_PAGE_TITLE_LENGTH = MAX_TITLE_LENGTH - TITLE_SUFFIX.length;
+
+/**
+ * Meta (Facebook/Instagram) Pixel ID. Env-only on purpose — unlike GA4 there is no
+ * hardcoded fallback, so a deploy that forgets NEXT_PUBLIC_META_PIXEL_ID renders no
+ * pixel at all rather than quietly reporting into the wrong ad account.
+ *
+ * `||`, not `??`, for the same reason as GA_MEASUREMENT_ID: the var ships empty in
+ * .env.local.example, and `""` must count as absent.
+ */
+export const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || "";
