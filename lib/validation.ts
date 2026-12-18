@@ -1,4 +1,18 @@
 import { z } from "zod";
+import { MAX_PAGE_TITLE_LENGTH, MAX_TITLE_LENGTH, TITLE_SUFFIX } from "@/lib/site-config";
+
+/**
+ * A page title as the page itself writes it, before the root layout appends
+ * `TITLE_SUFFIX`. Capped so the rendered <title> stays inside MAX_TITLE_LENGTH and
+ * Google does not cut it off mid-phrase — a title that fits only without the brand
+ * suffix is exactly how 13 pages ended up truncated in the Dec 2026 site audit.
+ */
+const metaTitleSchema = z
+  .string()
+  .max(
+    MAX_PAGE_TITLE_LENGTH,
+    `metaTitle must be at most ${MAX_PAGE_TITLE_LENGTH} characters: "${TITLE_SUFFIX}" is appended and the rendered title has to stay under ${MAX_TITLE_LENGTH}`,
+  );
 
 /** Always 3 letters (e.g. "crc") so a franchisee path segment never collides with the .cr TLD. */
 const countryCodeSchema = z.string().regex(/^[a-z]{3}$/, "countryCode must be a 3-letter lowercase code");
@@ -65,7 +79,7 @@ export const servicesSchema = z.array(serviceSchema);
  * small and readable — this is page copy, not service metadata.
  */
 export const servicePageSchema = z.object({
-  metaTitle: z.string(),
+  metaTitle: metaTitleSchema,
   metaDescription: z.string(),
   lede: z.string(),
   problem: z.array(z.string()).min(1),
@@ -107,7 +121,7 @@ export const servicePagesSchema = z.record(z.string(), servicePageSchema);
 export const serviceAreaSchema = z.object({
   slug: z.string(),
   name: z.string(),
-  metaTitle: z.string(),
+  metaTitle: metaTitleSchema,
   metaDescription: z.string(),
   lede: z.string(),
   cantons: z.array(z.string()).min(1),

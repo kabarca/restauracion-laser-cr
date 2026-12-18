@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { headquartersSchema, organizationSchema } from "@/lib/structured-data";
 import { franchisees } from "@/lib/content";
-import { SITE_URL } from "@/lib/site-config";
+import { SITE_URL, TITLE_SUFFIX } from "@/lib/site-config";
 import "./globals.css";
 
 const exo2 = Exo_2({
@@ -27,9 +27,11 @@ const headquarters = franchisees.find((f) => f.isHeadquarters);
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  // Every page title renders as `<its title>${TITLE_SUFFIX}`, so a page only gets
+  // MAX_PAGE_TITLE_LENGTH characters before Google truncates it mid-phrase.
   title: {
     default: "Restauración Láser — Limpieza láser industrial en Costa Rica",
-    template: "%s | Restauración Láser",
+    template: `%s${TITLE_SUFFIX}`,
   },
   description:
     "Limpieza láser profesional para óxido, pintura, grafiti y más, en todo Costa Rica.",

@@ -14,11 +14,11 @@ import { breadcrumbListSchema, faqPageSchema } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/alternativa-al-sandblasting" },
-  title: "Alternativa al sandblasting en Costa Rica",
+  title: "Alternativa al sandblasting con láser",
   description:
     "Limpieza láser como alternativa al sandblasting: sin arena, sin desgaste del metal y sin confinar el área. Comparación honesta, costos y cuándo el sandblasting sigue siendo mejor.",
   openGraph: {
-    title: "Alternativa al sandblasting en Costa Rica",
+    title: "Alternativa al sandblasting con láser",
     description:
       "Comparación honesta entre limpieza láser y sandblasting: desgaste, residuo, tiempo y costo, con los casos en que el abrasivo sigue ganando.",
     url: "/alternativa-al-sandblasting",

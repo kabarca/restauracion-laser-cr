@@ -85,3 +85,17 @@ export function buildWhatsAppLink(message?: string, number: string = WHATSAPP_NU
   const text = message ?? "Hola, me gustaría más información sobre Restauración Láser.";
   return `https://wa.me/${digits}?text=${encodeURIComponent(text)}`;
 }
+
+/**
+ * Title budget. Google truncates around 60 characters, so every rendered <title> —
+ * the page's own title plus the brand suffix the root layout appends — has to fit
+ * inside MAX_TITLE_LENGTH. That leaves MAX_PAGE_TITLE_LENGTH for the part a page
+ * writes, which is what `metaTitle` in data/service-pages.json and
+ * data/service-areas.json is validated against (see lib/validation.ts).
+ *
+ * TITLE_SUFFIX must stay in sync with the `template` in app/layout.tsx — it is the
+ * reason the per-page allowance is 39 and not 60.
+ */
+export const TITLE_SUFFIX = ` | ${SITE_NAME}`;
+export const MAX_TITLE_LENGTH = 60;
+export const MAX_PAGE_TITLE_LENGTH = MAX_TITLE_LENGTH - TITLE_SUFFIX.length;
