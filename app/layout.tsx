@@ -40,11 +40,13 @@ export const metadata: Metadata = {
   // an inherited "/" canonical on a sub-page would de-index it, so a new page MUST
   // declare its own `alternates.canonical`.
   alternates: { canonical: "/" },
-  // Proves domain ownership to Meta, which gates Aggregated Event Measurement —
-  // without it, conversions from iOS users who opted out of tracking go
-  // unattributed and event priority cannot be configured. Lives in the root
-  // layout so it renders on every page, including "/", which is the URL Meta
-  // actually fetches. The token is a public verification string, not a secret.
+  // Proves domain ownership to Meta: needed for custom conversions, and it takes
+  // link ownership so nobody else can edit how our URLs preview on Facebook and
+  // Instagram. It is NOT needed for Aggregated Event Measurement — Meta removed
+  // the manual 8-event prioritisation in June 2025 and now aggregates every
+  // eligible event automatically. Lives in the root layout so it renders on every
+  // page, including "/", which is the URL Meta fetches. The token is a public
+  // verification string, not a secret.
   verification: {
     other: { "facebook-domain-verification": "hevw6wotu7msg6xeelrii9wzbcwldj" },
   },
