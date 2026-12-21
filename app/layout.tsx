@@ -40,6 +40,14 @@ export const metadata: Metadata = {
   // an inherited "/" canonical on a sub-page would de-index it, so a new page MUST
   // declare its own `alternates.canonical`.
   alternates: { canonical: "/" },
+  // Proves domain ownership to Meta, which gates Aggregated Event Measurement —
+  // without it, conversions from iOS users who opted out of tracking go
+  // unattributed and event priority cannot be configured. Lives in the root
+  // layout so it renders on every page, including "/", which is the URL Meta
+  // actually fetches. The token is a public verification string, not a secret.
+  verification: {
+    other: { "facebook-domain-verification": "hevw6wotu7msg6xeelrii9wzbcwldj" },
+  },
 };
 
 export default function RootLayout({
