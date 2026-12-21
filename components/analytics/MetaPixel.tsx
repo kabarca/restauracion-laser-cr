@@ -15,6 +15,17 @@ import { META_PIXEL_ID } from "@/lib/site-config";
  * App Router client-side navigations. Without the effect below, every visit would
  * report as a single pageview on whatever page the visitor entered. Hence a client
  * component rather than a pair of <Script>s like GA.
+ *
+ * `autoConfig: false` — set before init, which is the only point it takes effect —
+ * turns off everything Meta collects on its own: InferredEvents (it was scraping
+ * every button's text, classList and destination as SubscribedButtonClick, which
+ * also risks double-counting the explicit Contact/Lead events in lib/analytics.ts),
+ * and the microdata/SmartSetup pass that ships our JSON-LD and the rates page to
+ * Meta. None of it is asked for and none of it is used. The same features have
+ * dashboard toggles in Events Manager, but those are renamed often and can be
+ * flipped back by anyone with account access — doing it here makes the decision
+ * explicit, reviewable and durable. The five events we actually want are
+ * unaffected: they are fired by hand through trackEvent.
  */
 export function MetaPixel() {
   const pathname = usePathname();
@@ -47,6 +58,7 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
+fbq('set', 'autoConfig', false, '${META_PIXEL_ID}');
 fbq('init', '${META_PIXEL_ID}');
 fbq('track', 'PageView');`}
       </Script>
